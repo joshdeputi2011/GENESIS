@@ -78,7 +78,7 @@ export function mountChapter4(sectionEl) {
         "
       >
         <img
-          src="/art/ch4-hand-reach.png"
+          src="${import.meta.env.BASE_URL}art/ch4-hand-reach.png"
           alt="Hand reaching toward the forbidden fruit"
           class="ch4-hand-img"
           style="height:100%;width:auto;max-width:none;display:block;visibility:hidden;will-change:transform;"
@@ -99,7 +99,7 @@ export function mountChapter4(sectionEl) {
           style="position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;"
         >
           <img
-            src="/art/ch4-bitten-core.png"
+            src="${import.meta.env.BASE_URL}art/ch4-bitten-core.png"
             alt="Bitten apple core"
             class="ch4-bitten-core-img"
             style="width:clamp(165px, 21vw, 275px);height:clamp(165px, 21vw, 275px);object-fit:contain;mix-blend-mode:multiply;display:block;transform:translateY(-2%);"
@@ -127,7 +127,7 @@ export function mountChapter4(sectionEl) {
         "
       >
         <img
-          src="/art/ch4-apple.png"
+          src="${import.meta.env.BASE_URL}art/ch4-apple.png"
           alt="The forbidden crimson apple"
           class="ch4-apple-img"
           style="
@@ -151,7 +151,7 @@ export function mountChapter4(sectionEl) {
       <!-- Upper-Right Shocked Eyes PiP Inset on Impact -->
       <div class="manga-pip ch4-shocked-pip" style="top:13vh;right:var(--gutter);width:clamp(210px, 24vw, 340px);height:clamp(80px, 8.8vw, 126px);opacity:0;">
         <img
-          src="/art/ch4-shocked-eyes.png"
+          src="${import.meta.env.BASE_URL}art/ch4-shocked-eyes.png"
           alt="Shocked eyes after the bite"
           style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block;"
         />
@@ -187,12 +187,12 @@ export function mountChapter4(sectionEl) {
   const reticleAnchor = sectionEl.querySelector('.ch4-reticle-anchor');
 
   // Generate exterior-white cutouts with smooth 175-220 ramp & 1px de-fringe
-  createInkCutoutDataURL('/art/ch4-apple.png', 220).then((url) => {
+  createInkCutoutDataURL(`${import.meta.env.BASE_URL}art/ch4-apple.png`, 220).then((url) => {
     appleImg.src = url;
     appleImg.style.visibility = 'visible';
   });
 
-  createInkCutoutDataURL('/art/ch4-hand-reach.png', 220).then((url) => {
+  createInkCutoutDataURL(`${import.meta.env.BASE_URL}art/ch4-hand-reach.png`, 220).then((url) => {
     handImg.src = url;
     handImg.style.visibility = 'visible';
   });

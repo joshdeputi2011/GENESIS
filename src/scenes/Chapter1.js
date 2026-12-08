@@ -48,7 +48,7 @@ export function mountChapter1(sectionEl) {
           "
         >
           <img
-            src="/art/ch1-adam.png"
+            src="${import.meta.env.BASE_URL}art/ch1-adam.png"
             alt="Adam rising from the dust of Eden"
             class="ch1-adam-img"
             style="
@@ -70,7 +70,7 @@ export function mountChapter1(sectionEl) {
           <div class="ch1-beat-panel-group ch1-beat-hand" style="opacity: 0;">
             <div class="ch1-framed-panel">
               <img
-                src="/art/ch1-hand.png"
+                src="${import.meta.env.BASE_URL}art/ch1-hand.png"
                 alt="Hand touching the grass and dust of Eden"
                 style="width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;display:block;"
               />
@@ -85,7 +85,7 @@ export function mountChapter1(sectionEl) {
             <div style="position:relative;">
               <div class="ch1-framed-panel">
                 <img
-                  src="/art/ch1-breath.png"
+                  src="${import.meta.env.BASE_URL}art/ch1-breath.png"
                   alt="Adam inhaling the breath of life"
                   style="width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply;display:block;"
                 />

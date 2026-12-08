@@ -22,7 +22,7 @@ export function mountChapter3(sectionEl) {
         style="display:grid;place-items:center;opacity:0;"
       >
         <img
-          src="/art/ch3-serpent-coil.png"
+          src="${import.meta.env.BASE_URL}art/ch3-serpent-coil.png"
           alt="Serpent coiled in darkened Eden foliage"
           class="ch3-serpent-img"
           style="
@@ -40,7 +40,7 @@ export function mountChapter3(sectionEl) {
       <!-- High-Velocity Horizontal Letterbox Serpent Eye-Strip Cut-In -->
       <div class="eye-strip-panel ch3-eye-strip" style="left: 0; right: 0; margin: 0 auto; top: 39vh; width: 56vw; height: 22vh; opacity: 0;">
         <img
-          src="/art/ch3-serpent-eyes.png"
+          src="${import.meta.env.BASE_URL}art/ch3-serpent-eyes.png"
           alt="Serpent scales and glowing slit eyes"
           class="ch3-eyes-img"
           style="width:100%;height:100%;object-fit:cover;transform:scale(1.10);display:block;will-change:transform;"

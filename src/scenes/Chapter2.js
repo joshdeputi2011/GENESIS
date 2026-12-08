@@ -15,7 +15,7 @@ export function mountChapter2(sectionEl) {
         </div>
         <div class="ch2-sleep-bleed" style="inset: -6% 0 0 0; mix-blend-mode: multiply;">
           <img
-            src="/art/ch2-adam-sleep.png"
+            src="${import.meta.env.BASE_URL}art/ch2-adam-sleep.png"
             alt="Adam in deep sleep"
             style="width:100%;height:100%;object-fit:cover;object-position:center top;mix-blend-mode:multiply;display:block;"
           />
@@ -81,7 +81,7 @@ export function mountChapter2(sectionEl) {
               style="width:84%;height:84%;border-radius:50%;overflow:hidden;display:grid;place-items:center;background-color:var(--color-parchment);"
             >
               <img
-                src="/art/ch2-eve-iris.png"
+                src="${import.meta.env.BASE_URL}art/ch2-eve-iris.png"
                 alt="Eve rising beside sleeping Adam"
                 class="ch2-eve-iris-img"
                 style="width:104%;height:104%;object-fit:cover;mix-blend-mode:multiply;display:block;will-change:transform;"

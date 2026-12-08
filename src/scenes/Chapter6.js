@@ -52,7 +52,7 @@ export function mountChapter6(sectionEl) {
           <!-- Panel I: Serpent (Warm Dust-Ochre Parchment Base) -->
           <div class="ch6-curse-card" style="background-color:#DDD2B8;">
             <img
-              src="/art/ch6-curse-serpent.png"
+              src="${import.meta.env.BASE_URL}art/ch6-curse-serpent.png"
               alt="The Serpent cursed to crawl upon its belly in dust"
               style="width:100%;height:100%;object-fit:cover;transform:scale(1.12);mix-blend-mode:multiply;filter:contrast(1.08);display:block;"
             />
@@ -64,7 +64,7 @@ export function mountChapter6(sectionEl) {
           <!-- Panel II: Eve (Muted Sorrow-Crimson Parchment Base) -->
           <div class="ch6-curse-card" style="background-color:#DFB4B4;">
             <img
-              src="/art/ch6-curse-eve.png"
+              src="${import.meta.env.BASE_URL}art/ch6-curse-eve.png"
               alt="Eve in sorrow under descending rain"
               style="width:100%;height:100%;object-fit:cover;transform:scale(1.12);mix-blend-mode:multiply;filter:contrast(1.08);display:block;"
             />
@@ -76,7 +76,7 @@ export function mountChapter6(sectionEl) {
           <!-- Panel III: Adam (Bruised Ash-Slate Parchment Base) -->
           <div class="ch6-curse-card" style="background-color:#D2CFC8;">
             <img
-              src="/art/ch6-curse-adam.png"
+              src="${import.meta.env.BASE_URL}art/ch6-curse-adam.png"
               alt="Adam amidst thorns and thistles on cracked earth"
               style="width:100%;height:100%;object-fit:cover;transform:scale(1.12);mix-blend-mode:multiply;filter:contrast(1.08);display:block;"
             />
@@ -117,7 +117,7 @@ export function mountChapter6(sectionEl) {
           style="position:relative;width:min(92vw, 1280px);aspect-ratio:16 / 9;max-height:76vh;border:4px solid #070707;outline:1.5px solid rgba(242,239,233,0.45);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,0.85);background-color:#F2EFE9;"
         >
           <img
-            src="/art/ch6-exile-figures.png"
+            src="${import.meta.env.BASE_URL}art/ch6-exile-figures.png"
             alt="Adam and Eve cast out from the Eden gate guarded by the flaming sword"
             class="ch6-exile-img"
             style="width:100%;height:100%;object-fit:cover;display:block;will-change:transform;"
