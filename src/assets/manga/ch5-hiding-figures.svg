@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Plane A: Long Geometric Hard-Edged Ink Cast Shadows Stretched Downward (0.92x) -->
+  <g id="cast-shadows-plane" style="transform-origin: 720px 710px;">
+    <!-- Hard ground line -->
+    <line x1="220" y1="712" x2="1220" y2="712" stroke="#0A0A0A" stroke-width="3" />
+    <!-- Geometric razor-edged shadows radiating downward and outward from overhead light -->
+    <polygon points="565,712 695,712 585,930 340,930" fill="#0A0A0A" />
+    <polygon points="735,712 865,712 1100,930 855,930" fill="#0A0A0A" />
+    <polygon points="645,712 795,712 840,930 600,930" fill="#0A0A0A" opacity="0.92" />
+  </g>
+
+  <!-- Plane B: High-Contrast Ink-Etched Adam & Eve Crouched & Trembling Behind Leaves (1.0x) -->
+  <g id="hiding-adam-eve">
+    <!-- Eve Crouching Tightly Right of Center, Shielding Face From Blinding Light -->
+    <g id="hiding-eve">
+      <path
+        d="M 742 712
+           C 732 645, 746 575, 782 536
+           C 812 504, 862 514, 882 554
+           C 902 594, 898 656, 886 712 Z"
+        fill="#FFFFFF"
+        stroke="#0A0A0A"
+        stroke-width="3.5"
+        stroke-linejoin="round"
+      />
+      <!-- Hard-edged shadow half (zero mid-tones) -->
+      <path
+        d="M 806 520 C 845 524, 876 552, 888 602 C 896 645, 890 684, 884 712 L 774 712 C 792 652, 812 582, 806 520 Z"
+        fill="#0A0A0A"
+      />
+      <!-- Eve's bowed head & cascading stark black hair -->
+      <path
+        d="M 762 496 C 756 462, 784 438, 818 442 C 852 446, 874 476, 868 512 C 864 548, 886 588, 880 624 C 852 590, 842 548, 836 512 C 818 494, 786 492, 762 496 Z"
+        fill="#0A0A0A"
+      />
+      <circle cx="792" cy="488" r="24" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3" />
+      <!-- Shielding arm raised over brow -->
+      <path
+        d="M 744 545 C 742 504, 764 472, 796 468 C 812 466, 816 482, 798 488 C 776 494, 768 518, 768 548 Z"
+        fill="#FFFFFF"
+        stroke="#0A0A0A"
+        stroke-width="3"
+      />
+    </g>
+
+    <!-- Adam Kneeling Left of Center, Huddled Over Eve & Trembling -->
+    <g id="hiding-adam">
+      <path
+        d="M 552 712
+           C 548 632, 570 546, 616 496
+           C 656 452, 718 462, 744 514
+           C 766 560, 764 640, 756 712 Z"
+        fill="#FFFFFF"
+        stroke="#0A0A0A"
+        stroke-width="3.6"
+        stroke-linejoin="round"
+      />
+      <!-- Hard India-ink cast shadow cutting down Adam's back and torso -->
+      <path
+        d="M 656 472 C 708 476, 742 516, 754 574 C 762 624, 760 670, 754 712 L 614 712 C 632 638, 654 552, 656 472 Z"
+        fill="#0A0A0A"
+      />
+      <!-- Adam's tense head turning nervously upward toward the sky -->
+      <path
+        d="M 608 446 C 602 410, 628 386, 662 390 C 696 394, 714 422, 704 454 C 696 476, 670 486, 646 482 C 624 478, 612 464, 608 446 Z"
+        fill="#FFFFFF"
+        stroke="#0A0A0A"
+        stroke-width="3.2"
+      />
+      <!-- Stark black silhouette hair -->
+      <path
+        d="M 604 448 C 594 410, 618 378, 658 378 C 692 378, 714 402, 710 434 C 692 414, 662 406, 638 422 C 626 430, 622 446, 624 462 C 612 462, 606 456, 604 448 Z"
+        fill="#0A0A0A"
+      />
+      <!-- Defensive arm shielding eyes from blinding glare -->
+      <path
+        d="M 565 538 C 562 486, 588 442, 636 430 C 654 426, 660 444, 642 452 C 612 466, 594 502, 592 544 Z"
+        fill="#FFFFFF"
+        stroke="#0A0A0A"
+        stroke-width="3.2"
+      />
+      <!-- Terrified eye peeking past forearm -->
+      <ellipse cx="662" cy="436" rx="10" ry="6" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2" />
+      <circle cx="663" cy="436" r="2.2" fill="#0A0A0A" />
+    </g>
+
+    <!-- Foreground Fig Leaves Directly Overlapping Knees -->
+    <g fill="#0A0A0A" stroke="#FFFFFF" stroke-width="2">
+      <path d="M 505 712 C 535 660, 585 638, 635 654 C 615 680, 598 698, 595 712 Z" />
+      <path d="M 795 712 C 815 660, 865 636, 922 658 C 895 682, 875 698, 868 712 Z" />
+    </g>
+  </g>
+</svg>

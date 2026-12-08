@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Background Ash Splinters (0.82x, z-index 5 — BEHIND title) -->
+  <g id="debris-bg" fill="#1C1917" stroke="#CFCBC2" stroke-width="1">
+    <polygon points="180,140 212,126 196,172" />
+    <polygon points="410,95 446,112 422,148" />
+    <polygon points="645,165 676,152 662,196" />
+    <polygon points="890,115 925,134 898,172" />
+    <polygon points="1160,155 1198,142 1180,192" />
+    <polygon points="295,695 332,680 315,728" />
+    <polygon points="565,745 598,732 582,780" />
+    <polygon points="875,715 912,700 895,748" />
+    <polygon points="1220,665 1256,650 1238,702" />
+    <path d="M 350 380 L 385 352 M 1040 420 L 1085 395 M 740 265 L 775 238" stroke="#A30B10" stroke-width="2" />
+  </g>
+
+  <!-- Midground Jagged Stone Fragments (1.18x, z-index 10 — CROSSING THROUGH LETTERS) -->
+  <g id="debris-mid" fill="#0D0D0D" stroke="#F2EFE9" stroke-width="1.8">
+    <polygon points="120,310 198,275 224,352 146,388" />
+    <polygon points="475,245 548,218 575,286 502,312" />
+    <polygon points="835,280 912,248 935,318 855,342" />
+    <polygon points="1215,295 1295,265 1318,342 1232,368" />
+    <polygon points="245,565 322,538 345,608 265,632" />
+    <polygon points="675,585 752,555 774,625 692,648" />
+    <polygon points="1035,545 1118,518 1138,595 1054,618" />
+    <!-- Woodcut hatching inside mid stone shards -->
+    <polygon points="475,245 548,218 575,286 502,312" fill="url(#hatch-vertical-light)" opacity="0.35" stroke="none" />
+    <polygon points="1035,545 1118,518 1138,595 1054,618" fill="url(#hatch-vertical-light)" opacity="0.35" stroke="none" />
+  </g>
+
+  <!-- Foreground Large Ink Boulders & Thorns (1.65x, z-index 25 — DIRECTLY IN FRONT OF TITLE) -->
+  <g id="debris-fg" fill="#070707" stroke="#A30B10" stroke-width="2.4">
+    <!-- Left sweeping foreground boulder + thorn -->
+    <path d="M -30 470 L 145 385 L 225 465 L 185 595 L 25 635 L -40 545 Z" />
+    <!-- Central upper-right jagged rock & thorn passing directly over "THE FALL" -->
+    <path d="M 885 110 L 1015 65 L 1068 158 L 985 235 L 875 198 Z" />
+    <!-- Lower center splintered thorn boulder -->
+    <path d="M 520 670 L 655 612 L 735 695 L 665 812 L 505 785 Z" />
+    <!-- Right edge colossal ink shard -->
+    <path d="M 1245 455 L 1470 390 L 1485 595 L 1315 655 L 1225 565 Z" />
+    <!-- Sharp crimson-tipped thorns protruding from foreground boulders -->
+    <path d="M 185 430 L 295 375 L 215 475 M 995 195 L 1115 245 L 965 225 M 685 655 L 805 602 L 718 708" fill="#070707" stroke="#F2EFE9" stroke-width="1.6" />
+  </g>
+</svg>

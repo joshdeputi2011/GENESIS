@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Massive Circular Crimson Backdrop (0.72x) -->
+  <g id="ch4-crimson-portal-circle">
+    <circle cx="720" cy="432" r="290" fill="url(#crimson-aura)" stroke="#0D0D0D" stroke-width="4" />
+    <circle cx="720" cy="432" r="272" fill="none" stroke="#F4F1EA" stroke-width="1.5" stroke-dasharray="14 8" opacity="0.45" />
+    <circle cx="720" cy="432" r="244" fill="url(#halftone-dots)" opacity="0.16" />
+  </g>
+
+  <!-- Twin Dark Branches & Gnarled Eden Roots Framing the Portal (1.15x) -->
+  <g id="ch4-roots-layer">
+    <!-- Left gnarled trunk & sweeping upper branch -->
+    <path
+      d="M -60 920 C 40 760, 185 655, 295 520 C 370 425, 345 305, 455 215 C 515 168, 605 190, 680 265
+         L 655 295 C 585 245, 515 245, 472 295 C 402 375, 435 495, 355 610 C 265 740, 155 835, 95 920 Z"
+      fill="#0D0D0D"
+    />
+    <!-- Right gnarled trunk & sweeping upper branch -->
+    <path
+      d="M 1500 920 C 1400 760, 1255 655, 1145 520 C 1070 425, 1095 305, 985 215 C 925 168, 835 190, 760 265
+         L 785 295 C 855 245, 925 245, 968 295 C 1038 375, 1005 495, 1085 610 C 1175 740, 1285 835, 1345 920 Z"
+      fill="#0D0D0D"
+    />
+    <!-- Ascending knotted foreground roots bottom left & right -->
+    <path d="M 110 920 C 235 810, 385 745, 545 720 C 415 785, 305 845, 240 920 Z" fill="#0D0D0D" />
+    <path d="M 1330 920 C 1205 810, 1055 745, 895 720 C 1025 785, 1135 845, 1200 920 Z" fill="#0D0D0D" />
+
+    <!-- Fine white woodcut bark striations on dark branches -->
+    <g stroke="#F4F1EA" stroke-width="1.4" fill="none" opacity="0.45" stroke-linecap="round">
+      <path d="M 125 835 C 225 725, 315 625, 385 495" />
+      <path d="M 415 355 C 465 265, 545 220, 625 255" />
+      <path d="M 1315 835 C 1215 725, 1125 625, 1055 495" />
+      <path d="M 1025 355 C 975 265, 895 220, 815 255" />
+    </g>
+
+    <!-- Hanging branchlet directly suspending the central fruit -->
+    <path d="M 650 130 C 685 185, 712 230, 720 278 C 728 230, 755 185, 790 130 Z" fill="#0D0D0D" />
+    <!-- Crisp black leaf silhouettes -->
+    <path d="M 720 218 C 675 185, 625 192, 595 225 C 635 238, 682 238, 720 218 Z" fill="#0D0D0D" />
+    <path d="M 720 218 C 765 185, 815 192, 845 225 C 805 238, 758 238, 720 218 Z" fill="#0D0D0D" />
+  </g>
+</svg>

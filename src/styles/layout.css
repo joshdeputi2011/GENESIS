@@ -1,0 +1,466 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-void);
+  color: var(--color-ink);
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-void);
+  color: var(--color-ink);
+  font-family: var(--font-caption);
+  /* Never set overflow: hidden on body — breaks GSAP ScrollTrigger pin: true */
+}
+
+#svg-shared-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.manga-root {
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+  background-color: var(--color-void);
+}
+
+.manga-chapter {
+  position: relative;
+  width: 100%;
+  isolation: isolate;
+}
+
+/* Sticky viewport stage inside scrollable chapter wrappers */
+.chapter-stage {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.chapter-stage--allow-bleed {
+  overflow: visible;
+}
+
+/* Artwork Slot Wrapper (supports SVG raw injection or raster PNG swap) */
+.manga-art-slot {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.manga-art-slot svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Manga Panel Borders & Gutters */
+.manga-panel {
+  position: relative;
+  border: var(--panel-border);
+  background-color: var(--color-parchment-panel);
+  overflow: hidden;
+}
+
+.manga-panel--bleed {
+  overflow: visible;
+}
+
+.manga-panel--dark {
+  background-color: var(--color-ink-deep);
+  border-color: var(--color-parchment);
+}
+
+/* Picture-in-Picture (PiP) Reaction Insets */
+.manga-pip {
+  position: absolute;
+  z-index: var(--z-pip);
+  border: 1.5px solid var(--color-ink);
+  background-color: var(--color-parchment-panel);
+  box-shadow: 5px 5px 0 rgba(13, 13, 13, 0.28);
+  overflow: hidden;
+  will-change: transform;
+}
+
+.manga-pip--dark {
+  border-color: var(--color-parchment);
+  background-color: var(--color-ink-deep);
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.65);
+}
+
+/* Horizontal Eye-Strip Letterbox Cut-In */
+.eye-strip-panel {
+  position: absolute;
+  z-index: var(--z-pip);
+  border: 2px solid var(--color-parchment);
+  outline: 2px solid var(--color-ink);
+  background-color: var(--color-ink-deep);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72);
+  overflow: hidden;
+  will-change: transform;
+}
+
+/* Manga Narration Caption Boxes */
+.manga-caption {
+  position: absolute;
+  z-index: var(--z-caption);
+  max-width: min(320px, 76vw);
+  padding: 11px 15px;
+  background-color: var(--color-parchment-panel);
+  color: var(--color-ink);
+  border: 1.5px solid var(--color-ink);
+  border-radius: 0;
+  box-shadow: var(--caption-shadow);
+  font-family: var(--font-caption);
+  font-size: clamp(0.78rem, 0.92vw, 0.88rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1.28;
+  text-transform: uppercase;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.manga-caption--dark {
+  background-color: #111111;
+  color: var(--color-parchment);
+  border: 1px solid var(--color-crimson);
+  box-shadow: var(--caption-shadow-dark);
+}
+
+.manga-caption--blinding {
+  background-color: var(--color-white);
+  color: var(--color-ink-deep);
+  border: 1.5px solid var(--color-ink-deep);
+  box-shadow: 4px 4px 0 rgba(10, 10, 10, 0.9);
+}
+
+.manga-caption em {
+  font-style: italic;
+  color: var(--color-crimson);
+}
+
+/* Adaptive Fixed Manga HUD */
+.manga-hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-hud);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: var(--hud-padding);
+  pointer-events: none;
+  color: var(--color-parchment);
+  transition: color 0.35s ease;
+}
+
+.manga-hud[data-theme="light"] {
+  color: #181512;
+}
+
+.manga-hud[data-theme="dark"] {
+  color: var(--color-parchment);
+}
+
+.manga-hud[data-theme="crimson"] {
+  color: var(--color-parchment);
+}
+
+.manga-hud[data-theme="blinding"] {
+  color: #181512;
+}
+
+.hud-emblem {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  color: currentColor;
+  padding: 7px 12px;
+  border: 1.5px solid currentColor;
+  background-color: rgba(13, 13, 13, 0.22);
+  backdrop-filter: blur(4px);
+  transition: background-color 0.35s ease, border-color 0.35s ease, transform 0.2s ease;
+}
+
+.manga-hud[data-theme="light"] .hud-emblem {
+  background-color: rgba(234, 227, 210, 0.92);
+}
+
+.manga-hud[data-theme="blinding"] .hud-emblem {
+  background-color: rgba(255, 255, 255, 0.92);
+}
+
+.hud-emblem:hover {
+  transform: translateY(-1px);
+}
+
+.hud-emblem-title {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 900;
+  letter-spacing: 0.22em;
+  line-height: 1;
+}
+
+.hud-status-wrap {
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.hud-chapter-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1.5px solid currentColor;
+  padding: 6px 12px 8px;
+  background-color: rgba(13, 13, 13, 0.32);
+  backdrop-filter: blur(4px);
+  white-space: nowrap;
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.manga-hud[data-theme="light"] .hud-chapter-pill {
+  background-color: rgba(234, 227, 210, 0.94);
+}
+
+.manga-hud[data-theme="blinding"] .hud-chapter-pill {
+  background-color: rgba(255, 255, 255, 0.94);
+}
+
+.manga-hud[data-theme="crimson"] .hud-chapter-pill {
+  background-color: rgba(120, 8, 12, 0.72);
+}
+
+.hud-chapter-label {
+  font-family: var(--font-caption);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.hud-progress-track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: rgba(128, 128, 128, 0.32);
+  overflow: hidden;
+}
+
+.hud-progress-fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-color: currentColor;
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.hud-chapter-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.hud-dot {
+  appearance: none;
+  border: 1.5px solid currentColor;
+  background: transparent;
+  color: currentColor;
+  font-family: var(--font-caption);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 6px;
+  cursor: pointer;
+  opacity: 1;
+  transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.manga-hud[data-theme="dark"] .hud-dot,
+.manga-hud[data-theme="crimson"] .hud-dot {
+  border-color: #F2EFE9;
+  color: #F2EFE9;
+  background-color: rgba(13, 13, 13, 0.45);
+}
+
+.manga-hud[data-theme="light"] .hud-dot {
+  border-color: #181512;
+  background-color: #EAE3D2;
+  color: #181512;
+}
+
+.manga-hud[data-theme="blinding"] .hud-dot {
+  border-color: #181512;
+  background-color: #FFFFFF;
+  color: #181512;
+}
+
+.hud-dot:hover,
+.hud-dot.is-active {
+  opacity: 1;
+}
+
+.manga-hud[data-theme="dark"] .hud-dot.is-active,
+.manga-hud[data-theme="crimson"] .hud-dot.is-active,
+.manga-hud[data-theme="dark"] .hud-dot:hover,
+.manga-hud[data-theme="crimson"] .hud-dot:hover {
+  background-color: #F2EFE9;
+  color: #0D0D0D;
+  border-color: #F2EFE9;
+}
+
+.manga-hud[data-theme="light"] .hud-dot.is-active,
+.manga-hud[data-theme="blinding"] .hud-dot.is-active,
+.manga-hud[data-theme="light"] .hud-dot:hover,
+.manga-hud[data-theme="blinding"] .hud-dot:hover {
+  background-color: #181512;
+  color: #EAE3D2;
+  border-color: #181512;
+}
+
+/* Tactile HOLD Reticle Component */
+.hold-reticle {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  z-index: var(--z-reticle);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.hold-reticle-btn {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-ink);
+  background-color: var(--color-parchment-panel);
+  color: var(--color-ink);
+  cursor: pointer;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 4px rgba(244, 241, 234, 0.28), 0 8px 24px rgba(0, 0, 0, 0.45);
+  transition: transform 0.16s ease, background-color 0.2s ease;
+}
+
+.hold-reticle-btn:hover {
+  transform: scale(1.06);
+}
+
+.hold-reticle-btn.is-holding {
+  transform: scale(0.95);
+  background-color: var(--color-white);
+}
+
+.hold-reticle-btn.is-complete {
+  background-color: var(--color-crimson);
+  color: var(--color-parchment);
+  border-color: var(--color-parchment);
+}
+
+.hold-reticle-ring {
+  position: absolute;
+  inset: -9px;
+  width: 66px;
+  height: 66px;
+  pointer-events: none;
+  transform: rotate(-90deg);
+}
+
+.hold-reticle-track {
+  fill: none;
+  stroke: rgba(244, 241, 234, 0.35);
+  stroke-width: 2;
+}
+
+.hold-reticle-progress {
+  fill: none;
+  stroke: var(--color-parchment);
+  stroke-width: 2.8;
+  stroke-linecap: butt;
+}
+
+.hold-reticle-inner {
+  font-family: var(--font-caption);
+  font-size: 0.56rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  text-align: center;
+  pointer-events: none;
+}
+
+.hold-reticle-hint {
+  font-family: var(--font-caption);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-parchment);
+  background-color: rgba(13, 13, 13, 0.72);
+  padding: 3px 8px;
+  border: 1px solid rgba(242, 239, 233, 0.45);
+  pointer-events: none;
+}
+
+/* Chapter Section Heights */
+.ch1 { height: 360vh; background-color: var(--color-ink); }
+.ch2 { height: 380vh; background-color: var(--color-parchment); }
+.ch3 { height: 420vh; background-color: var(--color-parchment); }
+.ch4 { height: auto; min-height: 100vh; background-color: var(--color-parchment-panel); }
+.ch5 { height: 440vh; background-color: var(--color-white); }
+.ch6 { height: 520vh; background-color: var(--color-void); }
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hud-chapter-dots {
+    display: none;
+  }
+
+  .manga-caption {
+    max-width: 82vw;
+    font-size: 0.76rem;
+    padding: 9px 12px;
+  }
+
+  .eye-strip-panel {
+    width: 88vw !important;
+    height: 18vh !important;
+  }
+}

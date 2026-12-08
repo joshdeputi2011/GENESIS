@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360">
+  <!-- Intact Forbidden Crimson Fruit -->
+  <g id="apple-whole">
+    <!-- Woodcut Stem & Veined Leaf -->
+    <path d="M 180 86 C 178 58, 188 38, 202 26" fill="none" stroke="#0D0D0D" stroke-width="6" stroke-linecap="round" />
+    <path
+      d="M 184 62 C 218 32, 266 36, 286 64 C 254 88, 214 86, 184 62 Z"
+      fill="#0D0D0D"
+      stroke="#F4F1EA"
+      stroke-width="1.6"
+    />
+    <path d="M 192 60 C 224 54, 250 56, 274 63" fill="none" stroke="#F4F1EA" stroke-width="1.2" opacity="0.65" />
+
+    <!-- Hyper-Saturated Crimson Body -->
+    <path
+      d="M 180 94
+         C 145 78, 86 92, 74 156
+         C 62 222, 102 308, 154 316
+         C 168 318, 175 308, 180 308
+         C 185 308, 192 318, 206 316
+         C 258 308, 298 222, 286 156
+         C 274 92, 215 78, 180 94 Z"
+      fill="#C90D12"
+      stroke="#0D0D0D"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+
+    <!-- Right-side Deep Woodcut Cross-Hatched Core Shadow -->
+    <path
+      d="M 218 96 C 266 112, 286 168, 276 226 C 266 278, 232 308, 198 314 C 226 276, 240 218, 238 164 C 236 132, 228 110, 218 96 Z"
+      fill="url(#hatch-cross)"
+      opacity="0.72"
+    />
+    <path
+      d="M 232 108 C 272 132, 284 185, 270 242 C 258 282, 228 306, 206 312 C 234 276, 252 225, 248 168 Z"
+      fill="#0D0D0D"
+      opacity="0.35"
+    />
+
+    <!-- Glossy Woodcut Crescent Highlight on Upper-Left -->
+    <path
+      d="M 118 122 C 98 142, 92 178, 102 212 C 110 176, 122 146, 144 128 Z"
+      fill="#FFFFFF"
+      stroke="#0D0D0D"
+      stroke-width="1.5"
+    />
+    <circle cx="112" cy="228" r="5" fill="#FFFFFF" />
+    <!-- Top dimple shadow -->
+    <path d="M 152 102 Q 180 118 208 102" fill="none" stroke="#0D0D0D" stroke-width="2.4" stroke-linecap="round" />
+  </g>
+
+  <!-- Bitten Apple Core & Exploding Crimson Splatter (Revealed on Bite Impact) -->
+  <g id="apple-core" opacity="0">
+    <!-- Stem -->
+    <path d="M 180 86 C 178 58, 188 38, 202 26" fill="none" stroke="#0D0D0D" stroke-width="6" stroke-linecap="round" />
+    <!-- Remaining Bitten Apple Top & Bottom Halves + Exposed Pale Core -->
+    <path
+      d="M 180 94
+         C 145 78, 92 94, 82 144
+         C 118 148, 148 176, 150 212
+         C 148 250, 122 276, 88 278
+         C 112 308, 140 316, 154 316
+         C 168 318, 175 308, 180 308
+         C 185 308, 192 318, 206 316
+         C 226 314, 246 300, 260 278
+         C 226 274, 202 246, 204 206
+         C 206 170, 232 146, 270 144
+         C 256 92, 212 78, 180 94 Z"
+      fill="#F4F1EA"
+      stroke="#0D0D0D"
+      stroke-width="4"
+      stroke-linejoin="round"
+    />
+    <!-- Crimson Skin Rims -->
+    <path d="M 180 94 C 145 78, 92 94, 82 144 C 118 128, 154 128, 180 132 C 210 128, 244 128, 270 144 C 256 92, 212 78, 180 94 Z" fill="#C90D12" stroke="#0D0D0D" stroke-width="2.5" />
+    <!-- Seeds & Crimson Juice Spray -->
+    <ellipse cx="170" cy="202" rx="5" ry="9" transform="rotate(-12 170 202)" fill="#0D0D0D" />
+    <ellipse cx="192" cy="212" rx="5" ry="9" transform="rotate(14 192 212)" fill="#0D0D0D" />
+    <g fill="#C90D12" stroke="#0D0D0D" stroke-width="1.2">
+      <circle cx="52" cy="182" r="9" />
+      <circle cx="308" cy="174" r="10" />
+      <circle cx="66" cy="242" r="6" />
+      <circle cx="316" cy="236" r="7" />
+    </g>
+  </g>
+</svg>

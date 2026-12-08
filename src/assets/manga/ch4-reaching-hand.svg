@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420">
+  <!-- Ink-Shaded Hand Reaching From Right Edge on Crimson Woodcut Surface -->
+  <g id="ch4-hand-group">
+    <!-- Forearm & Wrist Entering From Right -->
+    <path
+      d="M 740 165
+         L 440 172
+         C 392 174, 344 166, 295 142
+         C 242 118, 184 98, 126 106
+         C 110 108, 108 126, 124 134
+         C 172 144, 212 156, 250 172
+         L 740 285 Z"
+      fill="#F4F1EA"
+      stroke="#0D0D0D"
+      stroke-width="3.2"
+      stroke-linejoin="round"
+    />
+
+    <!-- Articulated Upper Fingers Curling Toward Fruit -->
+    <g id="hand-fingers-curl">
+      <!-- Index Finger -->
+      <path
+        d="M 295 144 C 242 114, 180 94, 118 106 C 102 110, 104 128, 122 134 C 178 142, 224 156, 266 176"
+        fill="#F4F1EA"
+        stroke="#0D0D0D"
+        stroke-width="3"
+        stroke-linejoin="round"
+      />
+      <!-- Middle Finger -->
+      <path
+        d="M 278 170 C 218 156, 152 152, 88 172 C 74 178, 78 198, 96 200 C 154 196, 212 200, 266 212"
+        fill="#F4F1EA"
+        stroke="#0D0D0D"
+        stroke-width="3"
+        stroke-linejoin="round"
+      />
+      <!-- Ring Finger -->
+      <path
+        d="M 284 206 C 232 204, 174 210, 122 232 C 108 240, 114 258, 132 256 C 180 246, 228 242, 276 246"
+        fill="#EFE9DC"
+        stroke="#0D0D0D"
+        stroke-width="2.8"
+        stroke-linejoin="round"
+      />
+      <!-- Little Finger -->
+      <path
+        d="M 304 238 C 258 244, 212 254, 174 274 C 162 282, 168 298, 184 294 C 222 282, 262 276, 308 274"
+        fill="#E8E1D3"
+        stroke="#0D0D0D"
+        stroke-width="2.8"
+        stroke-linejoin="round"
+      />
+      <!-- Thumb Curling Beneath -->
+      <path
+        d="M 358 266 C 314 292, 272 324, 226 334 C 210 336, 206 318, 222 308 C 262 284, 298 258, 336 242"
+        fill="#F4F1EA"
+        stroke="#0D0D0D"
+        stroke-width="3"
+        stroke-linejoin="round"
+      />
+    </g>
+
+    <!-- Heavy Ink Cross-Hatch Shading Across Wrist, Knuckles & Underside -->
+    <path
+      d="M 318 228 C 385 224, 465 232, 740 238 L 740 286 L 348 268 C 324 260, 312 246, 318 228 Z"
+      fill="url(#hatch-cross)"
+      opacity="0.78"
+    />
+    <path
+      d="M 415 174 L 740 168 L 740 218 L 410 210 Z"
+      fill="url(#hatch-vertical)"
+      opacity="0.45"
+    />
+    <!-- Tendon & knuckle engraving strokes -->
+    <g stroke="#0D0D0D" stroke-width="1.8" fill="none" stroke-linecap="round">
+      <path d="M 320 176 L 455 190" />
+      <path d="M 312 204 L 448 214" />
+      <path d="M 322 232 L 442 238" />
+      <path d="M 185 112 L 184 128" />
+      <path d="M 162 164 L 160 184" />
+      <path d="M 188 218 L 188 236" />
+    </g>
+  </g>
+</svg>

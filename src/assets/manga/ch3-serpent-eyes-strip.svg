@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid slice">
+  <rect width="1000" height="320" fill="#070707" />
+
+  <!-- Artwork group targeted for internal dolly-in zoom (scale: 1.0 -> 1.12) -->
+  <g id="serpent-eyes-art">
+    <!-- Interlocking B&W Obsidian Serpent Scale Armor -->
+    <g fill="#121212" stroke="#F2EFE9" stroke-width="1.4" stroke-opacity="0.38">
+      <path d="M 0 40 Q 75 90 150 40 Q 225 90 300 40 Q 375 90 450 40 Q 525 90 600 40 Q 675 90 750 40 Q 825 90 900 40 Q 975 90 1050 40 L 1050 0 L 0 0 Z" />
+      <path d="M -50 95 Q 35 155 120 95 Q 205 155 290 95 Q 375 155 460 95 Q 545 155 630 95 Q 715 155 800 95 Q 885 155 970 95 Q 1055 155 1120 95" fill="none" />
+      <path d="M -30 245 Q 55 295 140 245 Q 225 295 310 245 Q 395 295 480 245 Q 565 295 650 245 Q 735 295 820 245 Q 905 295 990 245" fill="none" />
+    </g>
+
+    <!-- Heavy Cross-Hatched Nose Bridge & Furrowed Viper Brow -->
+    <path
+      d="M 110 75 L 435 118 L 500 165 L 565 118 L 890 75 L 860 128 L 575 162 L 500 225 L 425 162 L 140 128 Z"
+      fill="#0B0B0B"
+      stroke="#F2EFE9"
+      stroke-width="2.2"
+      stroke-linejoin="round"
+    />
+    <rect x="440" y="95" width="120" height="190" fill="url(#hatch-vertical-light)" opacity="0.22" />
+
+    <!-- Left Glowing Eye Socket -->
+    <g id="serpent-eye-left">
+      <path
+        d="M 178 158 C 228 118, 342 126, 396 172 C 340 218, 224 214, 178 158 Z"
+        fill="#D9161C"
+        stroke="#F2EFE9"
+        stroke-width="2.8"
+      />
+      <ellipse cx="288" cy="166" rx="58" ry="38" fill="#F5B700" opacity="0.92" />
+      <ellipse cx="288" cy="166" rx="34" ry="26" fill="#FFE680" opacity="0.85" />
+    </g>
+
+    <!-- Right Glowing Eye Socket -->
+    <g id="serpent-eye-right">
+      <path
+        d="M 822 158 C 772 118, 658 126, 604 172 C 660 218, 776 214, 822 158 Z"
+        fill="#D9161C"
+        stroke="#F2EFE9"
+        stroke-width="2.8"
+      />
+      <ellipse cx="712" cy="166" rx="58" ry="38" fill="#F5B700" opacity="0.92" />
+      <ellipse cx="712" cy="166" rx="34" ry="26" fill="#FFE680" opacity="0.85" />
+    </g>
+
+    <!-- Contracting Vertical-Slit Pupils Group -->
+    <g id="slit-pupils">
+      <path
+        id="slit-pupil-left"
+        d="M 288 128 C 299 152, 299 180, 288 204 C 277 180, 277 152, 288 128 Z"
+        fill="#050505"
+      />
+      <path
+        id="slit-pupil-right"
+        d="M 712 128 C 723 152, 723 180, 712 204 C 701 180, 701 152, 712 128 Z"
+        fill="#050505"
+      />
+      <!-- Sharp specular catchlight dots -->
+      <circle cx="272" cy="152" r="5" fill="#FFFFFF" />
+      <circle cx="696" cy="152" r="5" fill="#FFFFFF" />
+    </g>
+
+    <!-- Sharp B&W Manga Brow Speed Hatching -->
+    <g stroke="#F2EFE9" stroke-width="1.5" opacity="0.55">
+      <line x1="65" y1="60" x2="175" y2="110" />
+      <line x1="45" y1="95" x2="160" y2="132" />
+      <line x1="935" y1="60" x2="825" y2="110" />
+      <line x1="955" y1="95" x2="840" y2="132" />
+    </g>
+  </g>
+</svg>

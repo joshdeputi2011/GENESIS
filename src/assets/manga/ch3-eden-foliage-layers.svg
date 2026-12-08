@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Plane 1: Deep Background Canopy Glow & Distant Twisted Trunks (0.62x) -->
+  <g id="foliage-bg-canopy">
+    <ellipse cx="720" cy="360" rx="460" ry="270" fill="#1E1914" opacity="0.72" />
+    <circle cx="720" cy="340" r="180" fill="#B89643" opacity="0.09" />
+    <!-- Vertical shadowed trunk silhouettes in background -->
+    <g fill="#0A0A0A" opacity="0.88">
+      <path d="M 180 0 L 245 0 C 232 280, 260 610, 295 900 L 155 900 C 175 610, 175 290, 180 0 Z" />
+      <path d="M 410 0 L 452 0 C 446 310, 425 600, 440 900 L 380 900 C 392 600, 405 310, 410 0 Z" />
+      <path d="M 995 0 L 1045 0 C 1035 310, 1055 610, 1075 900 L 975 900 C 990 610, 995 310, 995 0 Z" />
+      <path d="M 1190 0 L 1265 0 C 1255 290, 1285 600, 1300 900 L 1165 900 C 1180 600, 1185 290, 1190 0 Z" />
+    </g>
+    <!-- Fine pale ink canopy highlights -->
+    <path d="M 240 240 Q 720 120 1195 230" fill="none" stroke="#B89643" stroke-width="1.2" stroke-dasharray="14 8" opacity="0.35" />
+  </g>
+
+  <!-- Plane 2: Mid-ground Gnarled Botanical Branches (1.0x) -->
+  <g id="foliage-mid-branches">
+    <path
+      d="M -60 110 C 180 155, 360 120, 560 220 C 740 295, 920 165, 1180 190 C 1320 202, 1420 165, 1500 140
+         L 1500 -40 L -60 -40 Z"
+      fill="#0B0B0B"
+      stroke="#2B2620"
+      stroke-width="2"
+    />
+    <!-- Hanging dark vines & thorny tendrils -->
+    <g stroke="#0D0D0D" stroke-width="3.5" fill="none" stroke-linecap="round">
+      <path d="M 280 145 C 295 270, 265 390, 288 525" />
+      <path d="M 355 155 C 332 250, 368 335, 345 430" stroke-width="2.2" />
+      <path d="M 1125 175 C 1105 295, 1145 410, 1118 545" />
+      <path d="M 1030 185 C 1052 280, 1020 355, 1038 450" stroke-width="2.2" />
+    </g>
+    <!-- Leaf clusters hanging down -->
+    <g fill="#0A0A0A" stroke="#2D2720" stroke-width="1.2">
+      <path d="M 225 140 C 205 185, 225 235, 250 265 C 268 230, 275 182, 248 140 Z" />
+      <path d="M 300 152 C 288 200, 315 245, 336 272 C 350 232, 346 185, 318 152 Z" />
+      <path d="M 1140 182 C 1122 232, 1145 278, 1172 308 C 1185 268, 1185 220, 1162 182 Z" />
+      <path d="M 1218 170 C 1200 218, 1218 265, 1244 295 C 1258 258, 1256 208, 1236 170 Z" />
+    </g>
+  </g>
+
+  <!-- Plane 3a: Outermost Foreground Left Botanical Silhouette (1.35x + outward spread) -->
+  <g id="foliage-fg-left" fill="#050505">
+    <path d="M -80 -40 L 220 -40 C 175 185, 195 450, 145 710 C 185 770, 220 840, 260 940 L -80 940 Z" />
+    <path d="M 165 260 C 265 235, 365 268, 425 322 C 345 310, 252 315, 165 348 Z" stroke="#1E1A16" stroke-width="1.5" />
+    <path d="M 145 480 C 255 445, 360 470, 442 532 C 348 520, 245 528, 140 572 Z" stroke="#1E1A16" stroke-width="1.5" />
+    <path d="M 155 680 C 265 650, 355 675, 420 738 C 335 724, 248 730, 155 770 Z" stroke="#1E1A16" stroke-width="1.5" />
+  </g>
+
+  <!-- Plane 3b: Outermost Foreground Right Botanical Silhouette (1.35x + outward spread) -->
+  <g id="foliage-fg-right" fill="#050505">
+    <path d="M 1520 -40 L 1220 -40 C 1265 185, 1245 450, 1295 710 C 1255 770, 1220 840, 1180 940 L 1520 940 Z" />
+    <path d="M 1275 245 C 1175 220, 1075 255, 1015 308 C 1095 295, 1188 300, 1275 335 Z" stroke="#1E1A16" stroke-width="1.5" />
+    <path d="M 1295 465 C 1185 430, 1080 458, 998 520 C 1092 508, 1195 516, 1300 560 Z" stroke="#1E1A16" stroke-width="1.5" />
+    <path d="M 1285 675 C 1175 645, 1085 670, 1020 732 C 1105 718, 1192 725, 1285 765 Z" stroke="#1E1A16" stroke-width="1.5" />
+  </g>
+</svg>

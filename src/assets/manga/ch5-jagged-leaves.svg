@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Mid-ground Jagged Canopy & Sharp Backlit Fig Bushes -->
+  <g id="leaves-mid-canopy" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="2">
+    <path d="M 380 900 L 420 715 L 365 655 L 445 630 L 470 545 L 535 610 L 615 585 L 575 675 L 650 740 L 580 900 Z" />
+    <path d="M 1060 900 L 1020 715 L 1075 655 L 995 630 L 970 545 L 905 610 L 825 585 L 865 675 L 790 740 L 860 900 Z" />
+  </g>
+
+  <!-- Foreground Left Massive Backlit Razor-Sharp Fig Leaves (1.32x, parts outward left) -->
+  <g id="leaves-left-fg" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="miter">
+    <path d="M -80 920 L -80 180 L 165 255 L 95 340 L 295 395 L 155 485 L 365 555 L 195 640 L 385 745 L 180 825 L 265 920 Z" />
+    <!-- Sharp serrated fig lobes -->
+    <path d="M 110 470 C 215 415, 345 435, 445 495 C 365 515, 295 540, 240 590 C 175 555, 130 520, 110 470 Z" />
+    <path d="M 150 645 C 265 595, 395 620, 485 695 C 395 715, 315 745, 255 810 C 190 765, 165 710, 150 645 Z" />
+    <!-- Hard white rim-light vein edges -->
+    <path d="M 140 482 L 395 492 M 185 655 L 442 692" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  </g>
+
+  <!-- Foreground Right Massive Backlit Razor-Sharp Fig Leaves (1.32x, parts outward right) -->
+  <g id="leaves-right-fg" fill="#0A0A0A" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="miter">
+    <path d="M 1520 920 L 1520 180 L 1275 255 L 1345 340 L 1145 395 L 1285 485 L 1075 555 L 1245 640 L 1055 745 L 1260 825 L 1175 920 Z" />
+    <path d="M 1330 470 C 1225 415, 1095 435, 995 495 C 1075 515, 1145 540, 1200 590 C 1265 555, 1310 520, 1330 470 Z" />
+    <path d="M 1290 645 C 1175 595, 1045 620, 955 695 C 1045 715, 1125 745, 1185 810 C 1250 765, 1275 710, 1290 645 Z" />
+    <path d="M 1300 482 L 1045 492 M 1255 655 L 998 692" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  </g>
+</svg>

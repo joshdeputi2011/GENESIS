@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GENESIS: THE FALL — Interactive Digital Manga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600&family=Cinzel+Decorative:wght@700;900&display=swap"
+    rel="stylesheet"
+  />
+  <script type="module" crossorigin src="/assets/index-CE1u1F74.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-B98-KJzQ.css">
+</head>
+<body>
+  <!-- Shared reusable SVG patterns, cross-hatches, halftones & woodcut turbulence filters -->
+  <div id="svg-shared-defs" aria-hidden="true"></div>
+
+  <!-- Adaptive Minimal Manga HUD -->
+  <header id="manga-hud" class="manga-hud" data-theme="dark" aria-label="Chapter Navigation and Progress">
+    <a href="#chapter-1" class="hud-emblem" id="hud-emblem-btn" aria-label="Genesis - Return to top">
+      <span class="hud-emblem-title">GENESIS</span>
+    </a>
+
+    <div class="hud-status-wrap">
+      <div class="hud-chapter-pill" id="hud-chapter-pill">
+        <span class="hud-chapter-label" id="hud-chapter-label">I · ADAM</span>
+        <span class="hud-progress-track" aria-hidden="true">
+          <span class="hud-progress-fill" id="hud-progress-fill"></span>
+        </span>
+      </div>
+      <nav class="hud-chapter-dots" aria-label="Jump to Chapter">
+        <button type="button" class="hud-dot is-active" data-target="chapter-1" title="I · ADAM">I</button>
+        <button type="button" class="hud-dot" data-target="chapter-2" title="II · EVE">II</button>
+        <button type="button" class="hud-dot" data-target="chapter-3" title="III · THE SERPENT">III</button>
+        <button type="button" class="hud-dot" data-target="chapter-4" title="IV · THE APPLE">IV</button>
+        <button type="button" class="hud-dot" data-target="chapter-5" title="V · EXPOSURE">V</button>
+        <button type="button" class="hud-dot" data-target="chapter-6" title="VI · EXILE">VI</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Subtle organic paper grain & global screen-fx layer -->
+  <div id="global-paper-grain" aria-hidden="true"></div>
+
+  <!-- Main Scrollytelling Manga Canvas -->
+  <main id="manga-root" class="manga-root">
+    <section id="chapter-1" class="manga-chapter ch1" data-chapter="1" data-roman="I" data-title="ADAM" data-theme="dark"></section>
+    <section id="chapter-2" class="manga-chapter ch2" data-chapter="2" data-roman="II" data-title="CREATION OF EVE" data-theme="light"></section>
+    <section id="chapter-3" class="manga-chapter ch3" data-chapter="3" data-roman="III" data-title="THE SERPENT" data-theme="dark"></section>
+    <section id="chapter-4" class="manga-chapter ch4" data-chapter="4" data-roman="IV" data-title="THE APPLE" data-theme="crimson"></section>
+    <section id="chapter-5" class="manga-chapter ch5" data-chapter="5" data-roman="V" data-title="THE EXPOSURE" data-theme="blinding"></section>
+    <section id="chapter-6" class="manga-chapter ch6" data-chapter="6" data-roman="VI" data-title="THE EXILE" data-theme="dark"></section>
+  </main>
+
+</body>
+</html>

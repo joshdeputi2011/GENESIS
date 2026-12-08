@@ -1,0 +1,588 @@
+/* Woodcut Paper Grain, Vignettes, SFX Typography & Screen Effects */
+
+#global-paper-grain {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-vignette);
+  pointer-events: none;
+  opacity: 0.06;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(13, 13, 13, 0.35) 0px,
+      rgba(13, 13, 13, 0.35) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(13, 13, 13, 0.25) 0px,
+      rgba(13, 13, 13, 0.25) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+  mix-blend-mode: multiply;
+}
+
+/* Monumental Display Typography */
+.display-woodcut {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.94;
+  letter-spacing: 0.08em;
+  margin: 0;
+  filter: url(#woodcut-edge);
+}
+
+.display-subtitle {
+  font-family: var(--font-caption);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: clamp(0.75rem, 1.05vw, 0.95rem);
+  margin: 0;
+}
+
+/* Kinetic Manga SFX */
+.manga-sfx {
+  position: absolute;
+  z-index: var(--z-sfx);
+  font-family: var(--font-sfx);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 0.9;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform, opacity;
+}
+
+.manga-sfx--breath {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-style: italic;
+  font-size: clamp(1.8rem, 3.8vw, 3.6rem);
+  color: var(--color-ink);
+  -webkit-text-stroke: 1px var(--color-parchment);
+  letter-spacing: 0.08em;
+}
+
+.manga-sfx--crunch {
+  font-size: clamp(4.2rem, 10.5vw, 9.6rem);
+  color: var(--color-ink);
+  -webkit-text-stroke: 3px var(--color-parchment);
+  text-shadow:
+    5px 5px 0 var(--color-crimson),
+    -2px -2px 0 var(--color-parchment);
+  transform: skewX(-12deg) rotate(-8deg);
+}
+
+.manga-sfx--crack {
+  font-size: clamp(3.2rem, 7.6vw, 7rem);
+  color: var(--color-parchment);
+  -webkit-text-stroke: 2.5px var(--color-ink);
+  text-shadow: 4px 4px 0 var(--color-crimson-seared);
+  transform: skewX(-10deg) rotate(-5deg);
+}
+
+/* Chapter 1 Specific Stage Styling */
+.ch1-sky {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 52% 44%, #F7F4EC 0%, #EAE3D2 62%, #DFD5BC 100%);
+  z-index: 0;
+}
+
+.ch1-left-column {
+  position: absolute;
+  left: clamp(20px, 3.6vw, 52px);
+  top: 11.5vh;
+  bottom: 5.5vh;
+  width: clamp(195px, 17.5vw, 255px);
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  pointer-events: none;
+}
+
+.ch1-beat-panel-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  will-change: transform, opacity;
+}
+
+.ch1-framed-panel {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border: 2px solid #181512;
+  background-color: #F7F4EC;
+  box-shadow: 5px 5px 0 rgba(24, 21, 18, 0.22);
+  overflow: hidden;
+  z-index: 5;
+}
+
+.ch1-inline-caption {
+  position: relative;
+  margin-top: 14px;
+  max-width: 100%;
+  z-index: 6;
+  border: 1.5px solid #181512;
+  background-color: #F7F4EC;
+  color: #181512;
+  box-shadow: 3px 3px 0 rgba(24, 21, 18, 0.22);
+}
+
+.ch1-sfx-haah-anchored {
+  position: absolute;
+  left: calc(100% + 24px);
+  top: 32%;
+  z-index: 6;
+  white-space: nowrap;
+  transform: rotate(-4deg);
+  transform-origin: left center;
+}
+
+@media (max-width: 900px) {
+  .ch1-left-column {
+    width: clamp(150px, 30vw, 200px);
+    top: 10vh;
+    bottom: 4vh;
+    gap: 16px;
+  }
+
+  .ch1-sfx-haah-anchored {
+    left: calc(100% + 20px);
+    font-size: 1.4rem;
+  }
+}
+
+.ch1-void-cover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0D0D0D;
+  z-index: 16;
+  color: var(--color-parchment);
+  text-align: center;
+  overflow: visible;
+}
+
+.ch1-title-lockup {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 28vh;
+  z-index: 2;
+  padding: 0 24px;
+}
+
+.ch1-title-main {
+  font-size: clamp(3.4rem, 9vw, 8.4rem);
+  letter-spacing: 0.14em;
+  color: var(--color-parchment);
+}
+
+.ch1-title-sub {
+  margin-top: 14px;
+  color: var(--color-ochre);
+}
+
+.ch1-clouds-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 18;
+  overflow: visible;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.ch1-parallax-plane {
+  position: absolute;
+  inset: -6%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Chapter 2 Specific Stage Styling */
+.ch2-stage {
+  background-color: var(--color-parchment);
+  display: grid;
+  place-items: center;
+}
+
+.ch2-sleep-panel {
+  position: absolute;
+  width: min(30vw, 440px);
+  height: 68vh;
+  border: 1.5px solid var(--color-ink);
+  background-color: var(--color-parchment-panel);
+  box-shadow: 0 18px 46px rgba(13, 13, 13, 0.14);
+  z-index: var(--z-subject);
+  overflow: visible;
+}
+
+.ch2-sleep-bg-clip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.ch2-sleep-bleed {
+  position: absolute;
+  inset: -12% -22% -10% -22%;
+  z-index: var(--z-bleed);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.ch2-orb-layer {
+  position: absolute;
+  right: 8vw;
+  bottom: 10vh;
+  width: clamp(190px, 23vw, 340px);
+  height: clamp(190px, 23vw, 340px);
+  z-index: var(--z-fg);
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.ch2-ribbon-bridge {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-fg);
+  pointer-events: none;
+}
+
+.ch2-aperture-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-bleed);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.ch2-aperture-box {
+  position: relative;
+  width: min(86vw, 86vh);
+  height: min(86vw, 86vh);
+  display: grid;
+  place-items: center;
+  z-index: 3;
+}
+
+.ch2-aperture-portal {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background-color: var(--color-parchment);
+  clip-path: circle(0% at 50% 50%);
+  will-change: clip-path, opacity;
+}
+
+.ch2-aperture-ring {
+  position: absolute;
+  width: 84%;
+  height: 84%;
+  border-radius: 50%;
+  border: 3px solid var(--color-white);
+  outline: 2px solid var(--color-ink);
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Chapter 3 Specific Stage Styling */
+.ch3-stage {
+  background-color: var(--color-parchment);
+}
+
+.ch3-dark-canvas {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 42%, #1D1A15 0%, #0D0D0D 56%, #060606 100%);
+  z-index: var(--z-bg);
+  opacity: 0;
+}
+
+.ch3-hatch-curtain {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-curtain);
+  pointer-events: none;
+}
+
+.ch3-foliage-layer {
+  position: absolute;
+  inset: -8%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.ch3-serpent-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-subject);
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+/* Chapter 4 Specific Stage Styling */
+.ch4-stage {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: var(--color-parchment-panel);
+}
+
+.ch4-crimson-backdrop {
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-crimson-flood);
+  z-index: var(--z-mid);
+  opacity: 0;
+}
+
+.ch4-shutter-gutter {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 16vh;
+  background-color: var(--color-white);
+  border-top: 2px solid var(--color-ink);
+  border-bottom: 2px solid var(--color-ink);
+  z-index: var(--z-curtain);
+  pointer-events: none;
+  transform: translateY(-100%);
+  will-change: transform;
+}
+
+.ch4-slash-half-top,
+.ch4-slash-half-bot {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  z-index: var(--z-fg);
+  will-change: transform, opacity;
+}
+
+.ch4-slash-half-top {
+  background-color: var(--color-ink);
+  clip-path: polygon(0 0, 100% 0, 100% 24%, 0 76%);
+}
+
+.ch4-slash-half-bot {
+  background-color: var(--color-parchment-panel);
+  clip-path: polygon(0 76%, 100% 24%, 100% 100%, 0 100%);
+}
+
+/* Chapter 5 Specific Stage Styling */
+.ch5-stage {
+  background-color: var(--color-white);
+}
+
+.ch5-bloom-flash {
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-white);
+  mix-blend-mode: screen;
+  z-index: var(--z-curtain);
+  pointer-events: none;
+  opacity: 0;
+}
+
+.ch5-rays-wrap {
+  position: absolute;
+  inset: -10% -6% 0 -6%;
+  z-index: 20;
+  pointer-events: none;
+  filter: blur(8px);
+  mix-blend-mode: screen;
+  will-change: transform, opacity;
+}
+
+.ch5-exposure-vignette {
+  position: absolute;
+  inset: -12%;
+  z-index: 24;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 45%, transparent 30%, rgba(10, 10, 10, 0.92) 85%);
+  will-change: transform, opacity;
+}
+
+.ch5-echo-stack {
+  position: absolute;
+  top: 13vh;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.ch5-echo-text {
+  grid-area: 1 / 1;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2.6rem, 6.4vw, 5.8rem);
+  max-width: 86vw;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  line-height: 0.96;
+  white-space: nowrap;
+}
+
+.ch5-echo-primary {
+  color: var(--color-ink-deep);
+  text-shadow: 0 0 22px rgba(255, 255, 255, 0.98), 0 0 42px rgba(255, 255, 255, 0.95);
+}
+
+.ch5-echo-wave {
+  color: transparent;
+  -webkit-text-stroke: 1.8px var(--color-ink-deep);
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.9);
+}
+
+/* Chapter 6 Specific Stage Styling */
+.ch6-stage {
+  background-color: var(--color-void);
+}
+
+.ch6-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-vignette);
+  pointer-events: none;
+  --vignette-inner: 72%;
+  background: radial-gradient(circle at 50% 50%, transparent var(--vignette-inner), rgba(7, 7, 7, 0.96) 94%);
+}
+
+.ch6-letterbox-top,
+.ch6-letterbox-bot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 7vh;
+  background-color: var(--color-void);
+  z-index: var(--z-vignette);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.ch6-letterbox-top {
+  top: 0;
+  transform: translateY(-100%);
+}
+
+.ch6-letterbox-bot {
+  bottom: 0;
+  transform: translateY(100%);
+}
+
+.ch6-fall-backdrop {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, var(--color-crimson-seared) 0%, #3E0507 48%, var(--color-void) 100%);
+  z-index: var(--z-bg);
+  opacity: 0;
+}
+
+.ch6-fall-title-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+
+.ch6-fall-title {
+  font-size: clamp(3.8rem, 11vw, 10rem);
+  color: var(--color-parchment);
+  text-shadow: 0 8px 34px rgba(0, 0, 0, 0.9);
+}
+
+.ch6-fall-subtitle {
+  margin-top: 10px;
+  color: var(--color-parchment-bruised);
+  letter-spacing: 0.34em;
+}
+
+.ch6-return-btn {
+  appearance: none;
+  pointer-events: auto;
+  border: 1.5px solid var(--color-parchment);
+  border-radius: 0;
+  background-color: var(--color-void);
+  color: var(--color-parchment);
+  font-family: var(--font-caption);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.ch6-return-btn:hover {
+  background-color: var(--color-parchment);
+  color: var(--color-void);
+  transform: translateY(-2px);
+}
+
+.ch6-triptych-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 2.2vw, 32px);
+  width: min(88vw, 1180px);
+  align-items: stretch;
+}
+
+.ch6-curse-card {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  max-height: 68vh;
+  width: 100%;
+  overflow: hidden;
+  border: 2.5px solid var(--color-parchment);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72);
+}
+
+@media (max-width: 768px) {
+  .ch2-sleep-panel {
+    width: 68vw;
+    height: 54vh;
+  }
+
+  .ch5-echo-text {
+    font-size: clamp(1.75rem, 7.2vw, 3.2rem);
+    max-width: 92vw;
+  }
+
+  .ch6-triptych-grid {
+    gap: 8px;
+    width: 94vw;
+  }
+
+  .ch6-curse-card {
+    max-height: 46vh;
+  }
+}

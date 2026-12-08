@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" preserveAspectRatio="xMidYMid slice">
+  <!-- Stark High-Key B&W Letterbox Eye-Strip (Zero mid-tones) -->
+  <rect width="1000" height="320" fill="#FFFFFF" />
+
+  <!-- Hard Overhead Shadow Cast Across Brow Bridge -->
+  <path d="M 0 0 L 1000 0 L 1000 95 L 545 128 L 500 185 L 455 128 L 0 95 Z" fill="#0A0A0A" />
+
+  <!-- Frantic Manga Tremor Speed Lines Around Eyes -->
+  <g stroke="#0A0A0A" stroke-width="1.8" opacity="0.85">
+    <line x1="25" y1="125" x2="125" y2="140" />
+    <line x1="15" y1="170" x2="115" y2="170" />
+    <line x1="35" y1="215" x2="130" y2="200" />
+    <line x1="975" y1="125" x2="875" y2="140" />
+    <line x1="985" y1="170" x2="885" y2="170" />
+    <line x1="965" y1="215" x2="870" y2="200" />
+    <!-- Vertical sweat / dread hatch lines under eyes -->
+    <line x1="220" y1="226" x2="220" y2="298" stroke-width="2.2" />
+    <line x1="242" y1="234" x2="242" y2="288" stroke-width="1.6" />
+    <line x1="758" y1="234" x2="758" y2="288" stroke-width="1.6" />
+    <line x1="780" y1="226" x2="780" y2="298" stroke-width="2.2" />
+  </g>
+
+  <!-- Raised Terrified Brows -->
+  <path d="M 155 104 C 225 76, 335 76, 415 112" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+  <path d="M 845 104 C 775 76, 665 76, 585 112" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Left Wide-Open Eye With Pinprick Pupil in Blinding Glare -->
+  <g id="terrified-eye-left">
+    <path
+      d="M 162 172 C 214 114, 344 114, 398 172 C 344 226, 214 226, 162 172 Z"
+      fill="#FFFFFF"
+      stroke="#0A0A0A"
+      stroke-width="6"
+      stroke-linejoin="round"
+    />
+    <!-- Outer iris ring -->
+    <circle cx="282" cy="172" r="34" fill="none" stroke="#0A0A0A" stroke-width="3" />
+    <!-- Radial iris shock lines -->
+    <g stroke="#0A0A0A" stroke-width="1.4">
+      <line x1="282" y1="140" x2="282" y2="152" />
+      <line x1="282" y1="192" x2="282" y2="204" />
+      <line x1="250" y1="172" x2="262" y2="172" />
+      <line x1="302" y1="172" x2="314" y2="172" />
+    </g>
+    <!-- Pinprick terrified pupil -->
+    <circle cx="282" cy="172" r="4.5" fill="#0A0A0A" />
+  </g>
+
+  <!-- Right Wide-Open Eye With Pinprick Pupil in Blinding Glare -->
+  <g id="terrified-eye-right">
+    <path
+      d="M 838 172 C 786 114, 656 114, 602 172 C 656 226, 786 226, 838 172 Z"
+      fill="#FFFFFF"
+      stroke="#0A0A0A"
+      stroke-width="6"
+      stroke-linejoin="round"
+    />
+    <circle cx="718" cy="172" r="34" fill="none" stroke="#0A0A0A" stroke-width="3" />
+    <g stroke="#0A0A0A" stroke-width="1.4">
+      <line x1="718" y1="140" x2="718" y2="152" />
+      <line x1="718" y1="192" x2="718" y2="204" />
+      <line x1="686" y1="172" x2="698" y2="172" />
+      <line x1="738" y1="172" x2="750" y2="172" />
+    </g>
+    <circle cx="718" cy="172" r="4.5" fill="#0A0A0A" />
+  </g>
+
+  <!-- Stark nose bridge ridge -->
+  <path d="M 476 138 L 468 242 L 494 252" fill="none" stroke="#0A0A0A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

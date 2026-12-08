@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Stark Barren Horizon Sky -->
+  <rect width="1440" height="900" fill="#121110" />
+  <radialGradient id="exile-horizon-glow" cx="50%" cy="48%" r="55%">
+    <stop offset="0%" stop-color="#A30B10" stop-opacity="0.58" />
+    <stop offset="48%" stop-color="#292421" stop-opacity="0.72" />
+    <stop offset="100%" stop-color="#070707" stop-opacity="1" />
+  </radialGradient>
+  <rect width="1440" height="600" fill="url(#exile-horizon-glow)" />
+
+  <!-- Plane 1: Monumental Eden Gate Colonnade + Flaming Sword Slit (0.84x) -->
+  <g id="exile-gate-colonnade">
+    <!-- Burning Crimson Vertical Slit Behind the Gate -->
+    <rect x="688" y="135" width="64" height="445" fill="#C90D12" />
+    <rect x="708" y="155" width="24" height="425" fill="#FFFFFF" opacity="0.88" />
+    <!-- Flaming Sword Silhouette Guarding the Gate -->
+    <path
+      d="M 720 150
+         C 748 210, 732 275, 742 335
+         C 748 375, 734 420, 720 465
+         C 706 420, 692 375, 698 335
+         C 708 275, 692 210, 720 150 Z"
+      fill="#FFFFFF"
+      stroke="#C90D12"
+      stroke-width="4"
+    />
+    <path d="M 678 465 L 762 465 L 752 478 L 688 478 Z M 714 478 L 726 478 L 726 525 L 714 525 Z" fill="#070707" stroke="#F2EFE9" stroke-width="1.5" />
+
+    <!-- Left Monumental Cross-Hatched Gate Colonnade -->
+    <g fill="#0A0A0A" stroke="#F2EFE9" stroke-width="2">
+      <rect x="170" y="95" width="516" height="48" />
+      <rect x="215" y="143" width="115" height="440" />
+      <rect x="372" y="143" width="122" height="440" />
+      <rect x="536" y="143" width="148" height="440" />
+    </g>
+    <!-- Right Monumental Cross-Hatched Gate Colonnade -->
+    <g fill="#0A0A0A" stroke="#F2EFE9" stroke-width="2">
+      <rect x="754" y="95" width="516" height="48" />
+      <rect x="756" y="143" width="148" height="440" />
+      <rect x="946" y="143" width="122" height="440" />
+      <rect x="1110" y="143" width="115" height="440" />
+    </g>
+    <!-- Heavy Woodcut Hatching Across Gate Pillars -->
+    <rect x="215" y="143" width="469" height="440" fill="url(#hatch-vertical-light)" opacity="0.24" />
+    <rect x="756" y="143" width="469" height="440" fill="url(#hatch-vertical-light)" opacity="0.24" />
+  </g>
+
+  <!-- Barren Cracked Wasteland Horizon -->
+  <g id="exile-barren-ground">
+    <path d="M -40 578 L 1480 578 L 1480 940 L -40 940 Z" fill="#CFCBC2" stroke="#070707" stroke-width="3" />
+    <path d="M -40 578 L 1480 578 L 1480 940 L -40 940 Z" fill="url(#hatch-cross)" opacity="0.48" />
+    <!-- Stark cracked fissures & dead briars on barren plain -->
+    <g stroke="#070707" stroke-width="2.6" fill="none">
+      <path d="M 180 680 L 340 710 L 420 795 L 540 830" />
+      <path d="M 1240 660 L 1085 705 L 980 780 L 885 820" />
+      <path d="M 480 615 L 555 640 L 515 675" />
+      <path d="M 960 610 L 895 638 L 935 672" />
+    </g>
+    <!-- Long stark shadows stretching forward from the burning gate -->
+    <polygon points="688,578 752,578 960,940 480,940" fill="#A30B10" opacity="0.22" />
+  </g>
+
+  <!-- Plane 2: Foreground Back-View Silhouettes of Adam & Eve Walking Into Exile (1.22x, scale 1.05 -> 0.86) -->
+  <g id="exile-figures" style="transform-origin: 720px 720px;">
+    <!-- Cast shadows receding behind them toward gate -->
+    <polygon points="622,740 676,740 704,610 668,610" fill="#070707" opacity="0.55" />
+    <polygon points="736,740 790,740 762,610 726,610" fill="#070707" opacity="0.55" />
+
+    <!-- Adam (Back View, Left, Bowed Shoulders Walking Forward) -->
+    <path
+      d="M 624 745 L 630 658 L 614 585 C 614 548, 636 534, 656 534 C 678 534, 694 550, 692 586 L 680 662 L 688 745
+         L 668 745 L 656 675 L 644 745 Z"
+      fill="#070707"
+      stroke="#F2EFE9"
+      stroke-width="2"
+      stroke-linejoin="round"
+    />
+    <circle cx="655" cy="516" r="20" fill="#070707" stroke="#F2EFE9" stroke-width="1.8" />
+
+    <!-- Eve (Back View, Right, Hair Draped Over Stooped Back, Hand Linked) -->
+    <path
+      d="M 738 745 L 742 664 L 728 594 C 728 558, 746 544, 766 544 C 786 544, 800 562, 798 598 L 786 668 L 792 745
+         L 774 745 L 764 676 L 754 745 Z"
+      fill="#070707"
+      stroke="#F2EFE9"
+      stroke-width="2"
+      stroke-linejoin="round"
+    />
+    <!-- Eve's long cascading hair silhouette -->
+    <path
+      d="M 744 522 C 742 496, 788 496, 786 522 C 792 558, 798 602, 786 642 C 768 625, 748 625, 738 640 C 734 600, 740 558, 744 522 Z"
+      fill="#070707"
+      stroke="#F2EFE9"
+      stroke-width="1.6"
+    />
+
+    <!-- Linked hands silhouettes between Adam & Eve -->
+    <path d="M 688 605 C 704 624, 718 624, 734 608" fill="none" stroke="#070707" stroke-width="8" stroke-linecap="round" />
+    <path d="M 688 605 C 704 624, 718 624, 734 608" fill="none" stroke="#F2EFE9" stroke-width="1.5" stroke-linecap="round" />
+  </g>
+</svg>

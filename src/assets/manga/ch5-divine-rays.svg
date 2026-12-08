@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMin slice">
+  <!-- Five Soft Luminous White Divine Light Shafts (no dark strokes or wireframe lines) -->
+  <g id="god-ray-1" style="transform-origin: 720px -90px;">
+    <polygon points="720,-90 100,940 310,940" fill="rgba(255, 255, 255, 0.55)" stroke="none" />
+  </g>
+
+  <g id="god-ray-2" style="transform-origin: 720px -90px;">
+    <polygon points="720,-90 350,940 550,940" fill="rgba(255, 255, 255, 0.55)" stroke="none" />
+  </g>
+
+  <g id="god-ray-3" style="transform-origin: 720px -90px;">
+    <polygon points="720,-90 580,940 860,940" fill="rgba(255, 255, 255, 0.55)" stroke="none" />
+  </g>
+
+  <g id="god-ray-4" style="transform-origin: 720px -90px;">
+    <polygon points="720,-90 890,940 1090,940" fill="rgba(255, 255, 255, 0.55)" stroke="none" />
+  </g>
+
+  <g id="god-ray-5" style="transform-origin: 720px -90px;">
+    <polygon points="720,-90 1130,940 1340,940" fill="rgba(255, 255, 255, 0.55)" stroke="none" />
+  </g>
+
+  <!-- Soft Overhead Radiant Flare -->
+  <ellipse cx="720" cy="10" rx="520" ry="140" fill="rgba(255, 255, 255, 0.72)" />
+</svg>

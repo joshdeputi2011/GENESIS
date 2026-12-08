@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid meet">
+  <!-- Undulating Vertical Ink-Striation Moire Backdrop -->
+  <g id="triptych-moire-bg" opacity="0.45">
+    <rect x="0" y="0" width="1440" height="760" fill="url(#hatch-vertical-light)" />
+    <path
+      d="M 0 120 Q 360 70 720 120 T 1440 120 M 0 380 Q 360 330 720 380 T 1440 380 M 0 640 Q 360 590 720 640 T 1440 640"
+      fill="none"
+      stroke="#A30B10"
+      stroke-width="1.6"
+      opacity="0.4"
+    />
+  </g>
+
+  <!-- PANEL I: THE SERPENT — Coiled Flat in Ochre Dust -->
+  <g id="triptych-panel-1">
+    <polygon
+      points="92,48 458,36 446,698 78,684"
+      fill="#CFCBC2"
+      stroke="#F2EFE9"
+      stroke-width="3"
+    />
+    <!-- Ochre dust ground -->
+    <polygon points="84,485 450,492 446,698 78,684" fill="#B89643" opacity="0.68" />
+    <polygon points="84,485 450,492 446,698 78,684" fill="url(#hatch-cross)" opacity="0.45" />
+
+    <!-- Crushed serpent flat on belly in dust -->
+    <path
+      d="M 108 552 C 155 512, 225 568, 285 526 C 335 492, 378 538, 415 516
+         C 395 568, 338 566, 288 584 C 228 606, 158 572, 108 588 Z"
+      fill="#070707"
+      stroke="#F2EFE9"
+      stroke-width="2"
+    />
+    <!-- Heavy downward ink pressure lines forcing serpent into earth -->
+    <g stroke="#070707" stroke-width="2" opacity="0.72">
+      <line x1="165" y1="115" x2="165" y2="460" />
+      <line x1="215" y1="85" x2="215" y2="480" />
+      <line x1="270" y1="135" x2="270" y2="475" />
+      <line x1="335" y1="95" x2="335" y2="465" />
+      <line x1="385" y1="145" x2="385" y2="455" />
+    </g>
+    <!-- Shifting halftone curse shadow overlay -->
+    <polygon points="92,48 458,36 446,698 78,684" fill="url(#halftone-curse)" opacity="0.34" />
+    <!-- Cracked border teeth -->
+    <path d="M 92 48 L 165 110 L 140 165" fill="none" stroke="#070707" stroke-width="4" />
+    <path d="M 446 698 L 380 615 L 405 570" fill="none" stroke="#070707" stroke-width="4" />
+  </g>
+
+  <!-- PANEL II: EVE — Bowed Silhouette Wrapped in Descending Ink-Rain & Crimson Sorrow -->
+  <g id="triptych-panel-2">
+    <polygon
+      points="528,32 912,32 900,710 540,710"
+      fill="#CFCBC2"
+      stroke="#F2EFE9"
+      stroke-width="3"
+    />
+    <!-- Crimson sorrow wash behind figure -->
+    <polygon points="534,265 906,265 900,710 540,710" fill="#A30B10" opacity="0.52" />
+
+    <!-- Descending oppressive ink-rain lines -->
+    <g stroke="#070707" stroke-width="1.8" opacity="0.75">
+      <line x1="575" y1="45" x2="575" y2="690" />
+      <line x1="615" y1="60" x2="615" y2="540" />
+      <line x1="665" y1="45" x2="665" y2="395" />
+      <line x1="720" y1="55" x2="720" y2="360" />
+      <line x1="775" y1="45" x2="775" y2="405" />
+      <line x1="825" y1="65" x2="825" y2="555" />
+      <line x1="868" y1="45" x2="868" y2="690" />
+    </g>
+
+    <!-- Eve bowed deeply clasping arms around torso in sorrow -->
+    <path
+      d="M 632 698 C 618 595, 628 492, 668 426 C 696 382, 748 386, 774 432 C 804 486, 812 595, 796 698 Z"
+      fill="#070707"
+      stroke="#F2EFE9"
+      stroke-width="2.4"
+    />
+    <!-- Bowed head & cascading hair veiled in ink -->
+    <path
+      d="M 676 392 C 668 352, 695 322, 728 326 C 758 330, 778 362, 768 402 C 760 442, 778 510, 756 565 C 736 510, 724 445, 708 418 Z"
+      fill="#070707"
+    />
+    <path d="M 684 362 C 700 375, 718 378, 732 372" fill="none" stroke="#C90D12" stroke-width="2.6" />
+
+    <!-- Shifting halftone curse shadow overlay -->
+    <polygon points="528,32 912,32 900,710 540,710" fill="url(#halftone-curse)" opacity="0.38" />
+    <!-- Diagonal shatter crack -->
+    <path d="M 528 210 L 635 268 L 595 318" fill="none" stroke="#070707" stroke-width="4.5" />
+  </g>
+
+  <!-- PANEL III: ADAM — Thorns & Thistles Bursting Through Cracked Ground -->
+  <g id="triptych-panel-3">
+    <polygon
+      points="982,36 1348,48 1362,684 994,698"
+      fill="#CFCBC2"
+      stroke="#F2EFE9"
+      stroke-width="3"
+    />
+    <!-- Cracked cursed earth heavy cross-hatch -->
+    <polygon points="990,440 1354,445 1362,684 994,698" fill="url(#hatch-cross)" opacity="0.88" />
+
+    <!-- Adam stooped & laboring beneath tangled thorns -->
+    <path
+      d="M 1105 645 C 1095 560, 1118 475, 1165 426 C 1205 385, 1255 398, 1272 448 C 1288 498, 1282 575, 1272 645 Z"
+      fill="#0D0D0D"
+      stroke="#F2EFE9"
+      stroke-width="2.2"
+    />
+    <circle cx="1175" cy="392" r="28" fill="#0D0D0D" stroke="#F2EFE9" stroke-width="2" />
+
+    <!-- Razor-Sharp Thorns & Thistles Bursting Upward Around Adam -->
+    <g fill="#070707" stroke="#A30B10" stroke-width="1.4">
+      <path d="M 1015 685 L 1068 410 L 1035 350 L 1085 385 L 1118 255 L 1115 398 L 1165 365 L 1102 448 L 1072 685 Z" />
+      <path d="M 1295 685 L 1255 435 L 1320 355 L 1278 320 L 1305 225 L 1245 352 L 1208 320 L 1235 452 L 1245 685 Z" />
+      <!-- Foreground briar spikes across ground -->
+      <path d="M 1005 565 L 1155 512 L 1215 552 L 1345 495 L 1235 588 L 1135 555 Z" />
+    </g>
+
+    <!-- Shifting halftone curse shadow overlay -->
+    <polygon points="982,36 1348,48 1362,684 994,698" fill="url(#halftone-curse)" opacity="0.36" />
+    <path d="M 1348 180 L 1235 235 L 1265 292" fill="none" stroke="#070707" stroke-width="4.5" />
+  </g>
+</svg>

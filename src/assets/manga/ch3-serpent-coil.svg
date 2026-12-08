@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <!-- Gnarled Horizontal Eden Branch Supporting the Coiled Serpent -->
+  <g id="serpent-branch">
+    <path
+      d="M -60 445 C 180 420, 390 485, 595 435 C 795 385, 975 430, 1260 390
+         L 1260 468 C 980 508, 795 462, 595 512 C 390 562, 180 498, -60 525 Z"
+      fill="#141210"
+      stroke="#F2EFE9"
+      stroke-width="1.6"
+      stroke-opacity="0.35"
+    />
+    <!-- Bark woodcut grain striations -->
+    <path
+      d="M 40 468 C 190 452, 345 505, 515 470 M 645 450 C 805 422, 955 455, 1140 425"
+      fill="none"
+      stroke="#5C5347"
+      stroke-width="1.4"
+      stroke-dasharray="22 8"
+    />
+  </g>
+
+  <!-- Coiled Ink Serpent Silhouette Wrapped Around Gnarled Branch -->
+  <g id="serpent-body">
+    <!-- Rear coil passing behind branch -->
+    <path
+      d="M 385 455 C 365 340, 445 275, 520 325 C 575 362, 535 428, 495 445"
+      fill="#0A0A0A"
+      stroke="#F2EFE9"
+      stroke-width="2"
+      stroke-opacity="0.65"
+    />
+
+    <!-- Tail hanging ominously below branch on left -->
+    <path
+      d="M 465 505 C 435 615, 360 725, 395 835 C 404 755, 465 650, 505 520 Z"
+      fill="#070707"
+      stroke="#F2EFE9"
+      stroke-width="1.8"
+      stroke-opacity="0.55"
+    />
+
+    <!-- Main thick muscular coil wrapping over branch -->
+    <path
+      d="M 472 446 C 500 355, 625 320, 695 415 C 742 478, 698 582, 620 582 C 555 582, 518 518, 545 456
+         C 565 408, 632 415, 650 460 C 665 496, 632 534, 595 528"
+      fill="#080808"
+      stroke="#F2EFE9"
+      stroke-width="2.2"
+      stroke-opacity="0.72"
+      stroke-linecap="round"
+    />
+
+    <!-- Upper S-curve Neck Rising Toward Viewer / Center-Right -->
+    <path
+      d="M 622 418 C 665 320, 745 268, 745 198 C 745 142, 682 135, 646 185
+         C 618 224, 655 270, 692 272 C 740 274, 788 220, 778 168
+         C 770 128, 725 104, 682 115"
+      fill="none"
+      stroke="#080808"
+      stroke-width="48"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 622 418 C 665 320, 745 268, 745 198 C 745 142, 682 135, 646 185"
+      fill="none"
+      stroke="#F2EFE9"
+      stroke-width="2"
+      stroke-opacity="0.58"
+      stroke-linecap="round"
+    />
+
+    <!-- Diamond Woodcut Scale Pattern Along Coils -->
+    <path
+      d="M 550 420 C 575 395, 615 395, 645 420 M 640 370 C 668 355, 700 365, 718 390 M 665 315 C 695 305, 725 322, 735 348"
+      fill="none"
+      stroke="#B89643"
+      stroke-width="1.3"
+      stroke-dasharray="4 6"
+      opacity="0.6"
+    />
+
+    <!-- Angular Viper Head Descending from Hooded Canopy -->
+    <g id="serpent-head">
+      <path
+        d="M 652 175 L 705 135 L 758 148 L 774 185 L 725 224 L 668 214 Z"
+        fill="#070707"
+        stroke="#F2EFE9"
+        stroke-width="2.2"
+        stroke-linejoin="round"
+      />
+      <!-- Crimson/Amber Glowing Eye Slit on Coil Silhouette -->
+      <ellipse cx="708" cy="176" rx="12" ry="6" transform="rotate(-12 708 176)" fill="#D9161C" />
+      <ellipse cx="708" cy="176" rx="2.2" ry="5.5" transform="rotate(-12 708 176)" fill="#070707" />
+      <!-- Forked Crimson Tongue Flickering -->
+      <path
+        d="M 664 206 C 636 226, 618 242, 598 246 L 584 260 M 598 246 L 582 238"
+        fill="none"
+        stroke="#C90D12"
+        stroke-width="2.4"
+        stroke-linecap="round"
+      />
+    </g>
+  </g>
+</svg>

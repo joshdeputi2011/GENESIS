@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" style="overflow:visible;">
+  <!-- Transparent sky above y~490 lets full-100vh #0D0D0D black void fill every valley cleanly -->
+
+  <!-- Left parting cumulus mass (billowing up cleanly from bottom-left, zero top clip) -->
+  <g id="cloud-ridge-left">
+    <path
+      d="M -140 920 L -140 545
+         C -55 485, 75 495, 145 570
+         C 215 500, 345 510, 410 595
+         C 485 555, 595 585, 650 675
+         C 695 745, 695 835, 675 920 Z"
+      fill="#F2EFE9"
+      stroke="#0D0D0D"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+    <!-- Hand-inked woodcut contour curls inside cloud domes -->
+    <path
+      d="M -45 605 C 25 555, 105 575, 148 632 M 195 620 C 265 568, 345 588, 395 660 M 445 662 C 510 635, 575 678, 610 745"
+      fill="none"
+      stroke="#0D0D0D"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 20 715 C 135 668, 285 700, 380 765 C 475 725, 575 775, 628 855 L 628 920 L -80 920 Z"
+      fill="url(#hatch-vertical)"
+      opacity="0.32"
+    />
+    <path
+      d="M 75 795 C 170 760, 275 790, 355 845"
+      fill="none"
+      stroke="#0D0D0D"
+      stroke-width="1.6"
+      stroke-dasharray="8 5"
+    />
+  </g>
+
+  <!-- Right parting cumulus mass (billowing up cleanly from bottom-right, zero top clip) -->
+  <g id="cloud-ridge-right">
+    <path
+      d="M 1580 920 L 1580 535
+         C 1485 475, 1345 495, 1275 575
+         C 1200 500, 1065 515, 1005 600
+         C 920 555, 810 595, 755 680
+         C 710 750, 715 840, 745 920 Z"
+      fill="#F2EFE9"
+      stroke="#0D0D0D"
+      stroke-width="3"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 1465 598 C 1390 552, 1305 572, 1265 635 M 1215 618 C 1140 568, 1055 592, 1005 665 M 955 665 C 885 640, 820 685, 790 755"
+      fill="none"
+      stroke="#0D0D0D"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 1410 708 C 1290 662, 1145 698, 1055 770 C 958 730, 855 780, 802 860 L 802 920 L 1510 920 Z"
+      fill="url(#hatch-vertical)"
+      opacity="0.32"
+    />
+  </g>
+
+  <!-- Central foreground cumulus bridge tucked cleanly below center valley -->
+  <g id="cloud-ridge-center">
+    <path
+      d="M 415 920 C 445 775, 565 705, 675 748 C 725 675, 845 672, 908 745 C 1000 715, 1095 785, 1118 920 Z"
+      fill="#F7F4EE"
+      stroke="#0D0D0D"
+      stroke-width="2.6"
+    />
+    <path
+      d="M 540 830 C 612 768, 708 788, 765 840 M 782 805 C 848 758, 940 778, 1002 845"
+      fill="none"
+      stroke="#0D0D0D"
+      stroke-width="1.8"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 480 865 C 585 820, 705 845, 790 885 C 880 845, 995 860, 1065 920 L 460 920 Z"
+      fill="url(#hatch-cross)"
+      opacity="0.2"
+    />
+  </g>
+</svg>

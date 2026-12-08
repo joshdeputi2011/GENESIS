@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <!-- Outer golden aura rings -->
+  <circle cx="210" cy="210" r="192" fill="url(#ochre-dust-glow)" opacity="0.55" />
+  <circle cx="210" cy="210" r="168" fill="none" stroke="#0D0D0D" stroke-width="1.4" stroke-dasharray="10 6" />
+  <circle cx="210" cy="210" r="144" fill="none" stroke="#B89643" stroke-width="2" />
+
+  <!-- Cross-hatched celestial orb body -->
+  <g id="rib-orb-core">
+    <circle cx="210" cy="210" r="122" fill="#F7F4EE" stroke="#0D0D0D" stroke-width="3" />
+    <!-- Crescent woodcut shadow -->
+    <path
+      d="M 210 88 A 122 122 0 1 0 210 332 A 84 122 0 1 1 210 88 Z"
+      fill="url(#hatch-cross)"
+      opacity="0.72"
+    />
+    <path
+      d="M 210 88 A 122 122 0 1 0 210 332 A 100 122 0 1 1 210 88 Z"
+      fill="url(#halftone-dots)"
+      opacity="0.28"
+    />
+
+    <!-- Luminous Curved Rib Bone Silhouette Inside Orb -->
+    <path
+      d="M 164 148 C 212 124, 276 154, 276 212 C 276 266, 224 294, 170 278 C 206 270, 236 248, 238 212 C 240 174, 206 152, 164 148 Z"
+      fill="#FFFFFF"
+      stroke="#0D0D0D"
+      stroke-width="2.4"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 186 154 C 228 148, 260 178, 258 212 C 256 246, 226 270, 186 272"
+      fill="none"
+      stroke="#B89643"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+
+    <!-- Orbiting engraving arcs -->
+    <ellipse cx="210" cy="210" rx="158" ry="52" transform="rotate(-24 210 210)" fill="none" stroke="#0D0D0D" stroke-width="1.6" />
+    <ellipse cx="210" cy="210" rx="158" ry="52" transform="rotate(28 210 210)" fill="none" stroke="#B89643" stroke-width="1.4" stroke-dasharray="14 6" />
+  </g>
+</svg>

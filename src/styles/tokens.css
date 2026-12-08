@@ -1,0 +1,46 @@
+:root {
+  /* Palette Architecture */
+  --color-parchment: #F2EFE9;
+  --color-parchment-panel: #F4F1EA;
+  --color-parchment-bruised: #CFCBC2;
+  --color-ink: #0D0D0D;
+  --color-ink-deep: #0A0A0A;
+  --color-void: #070707;
+  --color-ochre: #B89643;
+  --color-ochre-pale: #E5D4A0;
+  --color-crimson: #C90D12;
+  --color-crimson-flood: #C40E14;
+  --color-crimson-seared: #A30B10;
+  --color-amber-slit: #F5B700;
+  --color-white: #FFFFFF;
+
+  /* Typography Scale */
+  --font-display: 'Cinzel Decorative', Georgia, 'Times New Roman', serif;
+  --font-caption: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  --font-sfx: 'Anton', Impact, Haettenschweiler, sans-serif;
+
+  /* Manga Structural Strokes */
+  --panel-border: 1.5px solid var(--color-ink);
+  --panel-border-thick: 3px solid var(--color-ink);
+  --panel-border-light: 1.5px solid var(--color-parchment);
+  --caption-shadow: 3px 3px 0 rgba(13, 13, 13, 0.22);
+  --caption-shadow-dark: 3px 3px 0 rgba(201, 13, 18, 0.32);
+
+  /* Z-Index Tiers */
+  --z-bg: 1;
+  --z-mid: 5;
+  --z-subject: 10;
+  --z-fg: 15;
+  --z-bleed: 20;
+  --z-pip: 25;
+  --z-caption: 30;
+  --z-sfx: 35;
+  --z-curtain: 40;
+  --z-reticle: 45;
+  --z-vignette: 50;
+  --z-hud: 100;
+
+  /* Layout Spacing */
+  --gutter: clamp(14px, 2.2vw, 32px);
+  --hud-padding: clamp(16px, 2.6vw, 36px);
+}

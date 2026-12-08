@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 860" style="overflow:visible;">
+  <!-- Adam in Deep Sleep — Out-of-Frame Bleed Portrait -->
+  <!-- Frame guide sits roughly at x: 100..540, y: 80..780; hair & shoulder deliberately break past left/right boundaries -->
+  <g id="adam-sleep-bleed-body">
+    <!-- Left-bleeding wind-draped ink hair locks extending OUTSIDE panel border (x < 100) -->
+    <path
+      d="M 178 242 C 120 228, 62 246, 18 282 C 58 272, 92 276, 118 292 C 74 302, 42 325, 10 360 C 56 342, 95 342, 134 358 Z"
+      fill="#0D0D0D"
+    />
+    <path
+      d="M 164 264 C 95 258, 35 285, -8 318"
+      fill="none"
+      stroke="#0D0D0D"
+      stroke-width="2.4"
+      stroke-linecap="round"
+    />
+
+    <!-- Right-bleeding draped shoulder & forearm breaking OUTSIDE panel border (x > 540) -->
+    <path
+      d="M 418 465 C 482 478, 548 518, 608 575 C 626 592, 636 624, 620 648 C 594 676, 542 668, 494 646 L 430 618 Z"
+      fill="#F4F1EA"
+      stroke="#0D0D0D"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 455 486 C 512 510, 565 552, 604 606 C 580 638, 535 636, 488 614 Z"
+      fill="url(#hatch-cross)"
+      opacity="0.72"
+    />
+
+    <!-- Sleeping Torso & Draped Moss-Linen Folds -->
+    <path
+      d="M 145 780 C 140 660, 154 548, 198 475 C 242 432, 326 422, 424 466 C 472 528, 495 645, 495 780 Z"
+      fill="#F2EFE9"
+      stroke="#0D0D0D"
+      stroke-width="3"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 152 778 C 156 665, 174 565, 214 495 C 254 532, 294 602, 314 778 Z"
+      fill="url(#hatch-vertical)"
+      opacity="0.56"
+    />
+
+    <!-- Exposed Side / Ribcage Highlight Where Rib Will Be Drawn -->
+    <path
+      d="M 318 565 C 352 572, 378 594, 392 622 M 316 598 C 348 606, 374 626, 386 654 M 314 634 C 342 642, 366 662, 376 686"
+      fill="none"
+      stroke="#B89643"
+      stroke-width="2.4"
+      stroke-linecap="round"
+    />
+    <ellipse cx="362" cy="616" rx="46" ry="64" fill="url(#ochre-dust-glow)" opacity="0.6" />
+
+    <!-- Adam's Sleeping Head Tilted on Shoulder -->
+    <path
+      d="M 196 346 C 186 278, 232 216, 304 214 C 378 212, 422 264, 418 334 C 414 398, 368 446, 306 446 C 248 446, 206 404, 196 346 Z"
+      fill="#F7F4EE"
+      stroke="#0D0D0D"
+      stroke-width="2.8"
+    />
+    <!-- Hair crown & locks framing peaceful face -->
+    <path
+      d="M 186 352 C 166 290, 204 210, 286 196 C 360 184, 428 228, 434 304 C 438 338, 424 374, 404 392 C 406 346, 396 300, 366 276 C 322 254, 266 268, 240 310 C 228 330, 224 366, 226 392 C 204 388, 192 372, 186 352 Z"
+      fill="#0D0D0D"
+    />
+    <!-- Closed tranquil eyelashes & serene lips -->
+    <path d="M 264 334 Q 284 344 302 332" fill="none" stroke="#0D0D0D" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 338 332 Q 358 342 376 330" fill="none" stroke="#0D0D0D" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 318 338 L 324 376 L 314 380" fill="none" stroke="#0D0D0D" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M 302 402 Q 320 408 338 400" fill="none" stroke="#0D0D0D" stroke-width="2.2" stroke-linecap="round" />
+    <!-- Cheek halftone shadow -->
+    <path d="M 218 350 C 234 395, 270 434, 312 436 C 282 414, 256 382, 242 346 Z" fill="url(#halftone-dots)" opacity="0.35" />
+  </g>
+</svg>
