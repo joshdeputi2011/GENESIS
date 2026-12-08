@@ -15,8 +15,9 @@ export function mountChapter2(sectionEl) {
         </div>
         <div class="ch2-sleep-bleed" style="inset: -6% 0 0 0; mix-blend-mode: multiply;">
           <img
-            src="${import.meta.env.BASE_URL}art/ch2-adam-sleep.png"
+            src="${import.meta.env.BASE_URL}art/ch2-adam-sleep.webp"
             alt="Adam in deep sleep"
+            decoding="async"
             style="width:100%;height:100%;object-fit:cover;object-position:center top;mix-blend-mode:multiply;display:block;"
           />
         </div>
@@ -29,7 +30,7 @@ export function mountChapter2(sectionEl) {
         </div>
       </div>
 
-      <svg class="ch2-ribbon-bridge" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+      <svg class="ch2-ribbon-bridge" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
         <path
           id="ch2-ribbon-1"
           d="M 745 545 C 885 520, 995 625, 1135 585 C 1225 560, 1215 440, 1085 385 C 940 325, 815 415, 720 445"
@@ -81,9 +82,10 @@ export function mountChapter2(sectionEl) {
               style="width:84%;height:84%;border-radius:50%;overflow:hidden;display:grid;place-items:center;background-color:var(--color-parchment);"
             >
               <img
-                src="${import.meta.env.BASE_URL}art/ch2-eve-iris.png"
+                src="${import.meta.env.BASE_URL}art/ch2-eve-iris.webp"
                 alt="Eve rising beside sleeping Adam"
                 class="ch2-eve-iris-img"
+                decoding="async"
                 style="width:104%;height:104%;object-fit:cover;mix-blend-mode:multiply;display:block;will-change:transform;"
               />
             </div>
@@ -115,21 +117,24 @@ export function mountChapter2(sectionEl) {
   });
 
   const capSleepLeft = createCaptionElement(
-    'SO THE LORD GOD CAUSED A DEEP SLEEP TO FALL UPON THE MAN...'
+    'SO THE LORD GOD CAUSED A DEEP SLEEP TO FALL UPON THE MAN...',
+    { className: 'ch2-cap-sleep-left' }
   );
   capSleepLeft.style.top = '28vh';
   capSleepLeft.style.left = 'var(--gutter)';
   capSleepLeft.style.opacity = '0';
 
   const capSleepRight = createCaptionElement(
-    '...AND WHILE HE SLEPT TOOK ONE OF HIS RIBS AND CLOSED UP ITS PLACE.'
+    '...AND WHILE HE SLEPT TOOK ONE OF HIS RIBS AND CLOSED UP ITS PLACE.',
+    { className: 'ch2-cap-sleep-right' }
   );
   capSleepRight.style.bottom = '24vh';
   capSleepRight.style.right = 'var(--gutter)';
   capSleepRight.style.opacity = '0';
 
   const capEve = createCaptionElement(
-    'AND THE RIB THAT THE LORD GOD HAD TAKEN FROM THE MAN HE MADE INTO A WOMAN.'
+    'AND THE RIB THAT THE LORD GOD HAD TAKEN FROM THE MAN HE MADE INTO A WOMAN.',
+    { className: 'ch2-cap-eve' }
   );
   capEve.style.bottom = '14vh';
   capEve.style.left = 'var(--gutter)';

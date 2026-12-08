@@ -22,9 +22,11 @@ export function mountChapter3(sectionEl) {
         style="display:grid;place-items:center;opacity:0;"
       >
         <img
-          src="${import.meta.env.BASE_URL}art/ch3-serpent-coil.png"
+          src="${import.meta.env.BASE_URL}art/ch3-serpent-coil.webp"
           alt="Serpent coiled in darkened Eden foliage"
           class="ch3-serpent-img"
+          loading="lazy"
+          decoding="async"
           style="
             width:min(86vw, 1220px);
             aspect-ratio:16 / 9;
@@ -40,9 +42,11 @@ export function mountChapter3(sectionEl) {
       <!-- High-Velocity Horizontal Letterbox Serpent Eye-Strip Cut-In -->
       <div class="eye-strip-panel ch3-eye-strip" style="left: 0; right: 0; margin: 0 auto; top: 39vh; width: 56vw; height: 22vh; opacity: 0;">
         <img
-          src="${import.meta.env.BASE_URL}art/ch3-serpent-eyes.png"
+          src="${import.meta.env.BASE_URL}art/ch3-serpent-eyes.webp"
           alt="Serpent scales and glowing slit eyes"
           class="ch3-eyes-img"
+          loading="lazy"
+          decoding="async"
           style="width:100%;height:100%;object-fit:cover;transform:scale(1.10);display:block;will-change:transform;"
         />
       </div>
@@ -100,7 +104,7 @@ export function mountChapter3(sectionEl) {
 
   const capWhisper1 = createCaptionElement(
     '&ldquo;DID GOD ACTUALLY SAY, &lsquo;YOU SHALL NOT EAT OF ANY TREE IN THE GARDEN&rsquo;?&rdquo;',
-    { variant: 'dark' }
+    { variant: 'dark', className: 'ch3-cap-whisper-1' }
   );
   capWhisper1.style.top = '20vh';
   capWhisper1.style.left = 'var(--gutter)';
@@ -108,7 +112,7 @@ export function mountChapter3(sectionEl) {
 
   const capWhisper2 = createCaptionElement(
     '&ldquo;YOU WILL NOT SURELY DIE... <em>YOUR EYES SHALL BE OPENED</em>.&rdquo;',
-    { variant: 'dark' }
+    { variant: 'dark', className: 'ch3-cap-whisper-2' }
   );
   capWhisper2.style.bottom = '22vh';
   capWhisper2.style.right = 'var(--gutter)';

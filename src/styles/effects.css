@@ -566,15 +566,224 @@
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72);
 }
 
+@media (max-width: 768px), (hover: none) and (pointer: coarse) {
+  .display-woodcut {
+    filter: none;
+  }
+
+  .ch1-parallax-plane,
+  .ch1-clouds-layer,
+  .ch2-sleep-bleed,
+  .ch2-orb-layer,
+  .ch2-aperture-portal,
+  .ch3-foliage-layer,
+  .ch3-serpent-wrap,
+  .ch4-shutter-gutter,
+  .ch4-slash-half-top,
+  .ch4-slash-half-bot,
+  .ch5-rays-wrap,
+  .ch5-exposure-vignette,
+  .ch6-letterbox-top,
+  .ch6-letterbox-bot,
+  .manga-sfx {
+    will-change: auto;
+  }
+}
+
 @media (max-width: 768px) {
+  /* Chapter 1 mobile framing */
+  .ch1-title-lockup {
+    top: 32vh;
+    padding: 0 16px;
+  }
+
+  .ch1-title-main {
+    font-size: clamp(2.35rem, 12vw, 3.6rem);
+    letter-spacing: 0.08em;
+  }
+
+  .ch1-title-sub {
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+  }
+
+  .ch1-adam-layer {
+    justify-items: end !important;
+    padding-right: 1vw;
+  }
+
+  .ch1-adam-img {
+    height: clamp(50vh, 64vh, 70vh) !important;
+    max-width: 72vw !important;
+  }
+
+  .ch1-left-column {
+    left: 12px;
+    top: 10vh;
+    bottom: auto;
+    width: min(44vw, 175px);
+    gap: 12px;
+  }
+
+  .ch1-inline-caption {
+    margin-top: 7px;
+    padding: 6px 8px;
+    font-size: 0.64rem;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+  }
+
+  .ch1-sfx-haah-anchored {
+    left: calc(100% + 8px);
+    top: 28%;
+    font-size: 1.1rem;
+    letter-spacing: 0.05em;
+  }
+
+  /* Chapter 2 mobile framing */
   .ch2-sleep-panel {
-    width: 68vw;
-    height: 54vh;
+    width: 62vw;
+    height: 44vh;
+  }
+
+  .ch2-orb-layer {
+    right: 4vw;
+    bottom: 8vh;
+    width: clamp(110px, 32vw, 165px);
+    height: clamp(110px, 32vw, 165px);
+  }
+
+  .ch2-cap-sleep-left {
+    top: 11vh !important;
+    left: 14px !important;
+    right: auto !important;
+  }
+
+  .ch2-cap-sleep-right {
+    bottom: 11vh !important;
+    right: 14px !important;
+    left: auto !important;
+  }
+
+  .ch2-cap-eve {
+    bottom: 10vh !important;
+    left: 14px !important;
+  }
+
+  /* Chapter 3 mobile framing */
+  .ch3-serpent-img {
+    width: 96vw !important;
+    max-width: 96vw !important;
+    min-height: 220px;
+    object-fit: cover;
+  }
+
+  .ch3-cap-whisper-1 {
+    top: 12vh !important;
+    left: 14px !important;
+  }
+
+  .ch3-cap-whisper-2 {
+    bottom: 11vh !important;
+    right: 14px !important;
+  }
+
+  .ch3-sfx-curve-svg {
+    bottom: 4vh !important;
+    height: 18vh !important;
+  }
+
+  /* Chapter 4 mobile framing */
+  .ch4-hand-wrap {
+    top: auto !important;
+    bottom: 18vh;
+    right: -4vw !important;
+    height: auto !important;
+    width: 76vw !important;
+  }
+
+  .ch4-hand-img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .ch4-apple-slot {
+    top: 43% !important;
+    width: clamp(150px, 44vw, 215px) !important;
+    height: clamp(150px, 44vw, 215px) !important;
+  }
+
+  .ch4-bitten-core-img {
+    width: clamp(130px, 38vw, 190px) !important;
+    height: clamp(130px, 38vw, 190px) !important;
+  }
+
+  .ch4-reticle-anchor {
+    top: 66vh !important;
+  }
+
+  .ch4-shocked-pip {
+    top: 11vh !important;
+    right: 14px !important;
+    width: 54vw !important;
+    height: 10.5vh !important;
+  }
+
+  .ch4-sfx-crunch {
+    left: 5vw !important;
+    top: 24vh !important;
+    font-size: clamp(2.5rem, 13vw, 3.8rem);
+  }
+
+  .ch4-cap-tempt {
+    top: 12vh !important;
+    left: 14px !important;
+  }
+
+  .ch4-cap-bite {
+    bottom: 10vh !important;
+    left: 14px !important;
+  }
+
+  /* Chapter 5 mobile framing */
+  .ch5-figures-wrap {
+    padding-bottom: 18vh !important;
+  }
+
+  .ch5-hiding-img {
+    width: 92vw !important;
+    max-height: 50vh !important;
+  }
+
+  .ch5-echo-stack {
+    top: 13vh;
+    padding: 0 12px;
   }
 
   .ch5-echo-text {
-    font-size: clamp(1.75rem, 7.2vw, 3.2rem);
+    font-size: clamp(1.3rem, 6vw, 2.3rem);
+    letter-spacing: 0.03em;
     max-width: 92vw;
+    white-space: normal;
+  }
+
+  .ch5-fear-caption {
+    bottom: 5vh !important;
+    left: 14px !important;
+    right: 14px !important;
+    max-width: none !important;
+    text-align: center;
+  }
+
+  /* Chapter 6 mobile framing */
+  .ch6-sfx-crack {
+    top: 15vh !important;
+    right: 8vw !important;
+    font-size: clamp(2.3rem, 12vw, 3.6rem);
+  }
+
+  .ch6-triptych-wrap {
+    padding: 4vh 12px !important;
   }
 
   .ch6-triptych-grid {
@@ -583,6 +792,63 @@
   }
 
   .ch6-curse-card {
-    max-height: 46vh;
+    max-height: 36vh;
+    border-width: 1.5px;
+  }
+
+  .ch6-cap-serpent {
+    top: 10.5vh !important;
+    bottom: auto !important;
+    left: 14px !important;
+    right: auto !important;
+  }
+
+  .ch6-cap-eve {
+    top: 18vh !important;
+    bottom: auto !important;
+    left: auto !important;
+    right: 14px !important;
+  }
+
+  .ch6-cap-adam {
+    bottom: 9vh !important;
+    top: auto !important;
+    left: 14px !important;
+    right: auto !important;
+  }
+
+  .ch6-fall-title {
+    font-size: clamp(2.4rem, 12vw, 3.8rem);
+    letter-spacing: 0.06em;
+  }
+
+  .ch6-fall-subtitle {
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+  }
+
+  .ch6-exile-frame {
+    padding: 6vh 12px !important;
+  }
+
+  .ch6-exile-panel {
+    width: 94vw !important;
+    border-width: 2.5px !important;
+  }
+
+  .ch6-exile-cta {
+    bottom: 10px !important;
+    right: 10px !important;
+  }
+
+  .ch6-return-btn {
+    padding: 8px 13px;
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+  }
+
+  .ch6-cap-exile {
+    bottom: 11vh !important;
+    left: 14px !important;
   }
 }

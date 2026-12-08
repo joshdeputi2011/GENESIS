@@ -219,7 +219,14 @@ export async function createInkCutoutDataURL(src, threshold = 220, options = {})
 function loadImage(src) {
   return new Promise((resolve, reject) => {
     const img = new Image();
-    img.crossOrigin = 'anonymous';
+    try {
+      const resolved = new URL(src, window.location.href);
+      if (resolved.origin !== window.location.origin) {
+        img.crossOrigin = 'anonymous';
+      }
+    } catch {
+      // Relative or blob URL on same origin does not require crossOrigin
+    }
     img.onload = () => resolve(img);
     img.onerror = reject;
     img.src = src;

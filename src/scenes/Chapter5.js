@@ -22,9 +22,11 @@ export function mountChapter5(sectionEl) {
         "
       >
         <img
-          src="${import.meta.env.BASE_URL}art/ch5-hiding-figures.png"
+          src="${import.meta.env.BASE_URL}art/ch5-hiding-figures.webp"
           alt="Adam and Eve hiding behind fig leaves under divine rays"
           class="ch5-hiding-img"
+          loading="lazy"
+          decoding="async"
           style="width:min(74vw, 900px);height:auto;max-height:70vh;aspect-ratio:4 / 3;object-fit:contain;filter:contrast(1.1);display:block;will-change:transform;"
         />
       </div>
@@ -42,8 +44,10 @@ export function mountChapter5(sectionEl) {
       <!-- Terrified Eyes Horizontal B&W Letterbox Cut-In (1.45x) -->
       <div class="eye-strip-panel ch5-eye-strip" style="left: 0; right: 0; margin: 0 auto; top: 40vh; width: 54vw; height: 20vh; border-color: #0A0A0A; outline-color: #FFFFFF; opacity: 0;">
         <img
-          src="${import.meta.env.BASE_URL}art/ch5-terrified-eyes.png"
+          src="${import.meta.env.BASE_URL}art/ch5-terrified-eyes.webp"
           alt="Adam and Eve terrified eyes"
+          loading="lazy"
+          decoding="async"
           style="width:100%;height:100%;object-fit:cover;transform:scale(1.05);display:block;"
         />
       </div>

@@ -78,9 +78,11 @@ export function mountChapter4(sectionEl) {
         "
       >
         <img
-          src="${import.meta.env.BASE_URL}art/ch4-hand-reach.png"
+          src="${import.meta.env.BASE_URL}art/ch4-hand-reach.webp"
           alt="Hand reaching toward the forbidden fruit"
           class="ch4-hand-img"
+          loading="lazy"
+          decoding="async"
           style="height:100%;width:auto;max-width:none;display:block;visibility:hidden;will-change:transform;"
         />
       </div>
@@ -99,9 +101,11 @@ export function mountChapter4(sectionEl) {
           style="position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;"
         >
           <img
-            src="${import.meta.env.BASE_URL}art/ch4-bitten-core.png"
+            src="${import.meta.env.BASE_URL}art/ch4-bitten-core.webp"
             alt="Bitten apple core"
             class="ch4-bitten-core-img"
+            loading="lazy"
+            decoding="async"
             style="width:clamp(165px, 21vw, 275px);height:clamp(165px, 21vw, 275px);object-fit:contain;mix-blend-mode:multiply;display:block;transform:translateY(-2%);"
           />
         </div>
@@ -127,9 +131,11 @@ export function mountChapter4(sectionEl) {
         "
       >
         <img
-          src="${import.meta.env.BASE_URL}art/ch4-apple.png"
+          src="${import.meta.env.BASE_URL}art/ch4-apple.webp"
           alt="The forbidden crimson apple"
           class="ch4-apple-img"
+          loading="lazy"
+          decoding="async"
           style="
             width:100%;
             height:100%;
@@ -151,8 +157,10 @@ export function mountChapter4(sectionEl) {
       <!-- Upper-Right Shocked Eyes PiP Inset on Impact -->
       <div class="manga-pip ch4-shocked-pip" style="top:13vh;right:var(--gutter);width:clamp(210px, 24vw, 340px);height:clamp(80px, 8.8vw, 126px);opacity:0;">
         <img
-          src="${import.meta.env.BASE_URL}art/ch4-shocked-eyes.png"
+          src="${import.meta.env.BASE_URL}art/ch4-shocked-eyes.webp"
           alt="Shocked eyes after the bite"
+          loading="lazy"
+          decoding="async"
           style="width:100%;height:100%;object-fit:cover;transform:scale(1.08);display:block;"
         />
       </div>
@@ -186,26 +194,48 @@ export function mountChapter4(sectionEl) {
   const sfxCrunch = sectionEl.querySelector('.ch4-sfx-crunch');
   const reticleAnchor = sectionEl.querySelector('.ch4-reticle-anchor');
 
-  // Generate exterior-white cutouts with smooth 175-220 ramp & 1px de-fringe
-  createInkCutoutDataURL(`${import.meta.env.BASE_URL}art/ch4-apple.png`, 220).then((url) => {
-    appleImg.src = url;
-    appleImg.style.visibility = 'visible';
-  });
+  // Generate exterior-white cutouts lazily when Chapter 4 nears viewport (saves mobile startup memory)
+  let cutoutsStarted = false;
+  const startCutouts = () => {
+    if (cutoutsStarted) return;
+    cutoutsStarted = true;
+    createInkCutoutDataURL(`${import.meta.env.BASE_URL}art/ch4-apple.webp`, 220).then((url) => {
+      appleImg.src = url;
+      appleImg.style.visibility = 'visible';
+    });
 
-  createInkCutoutDataURL(`${import.meta.env.BASE_URL}art/ch4-hand-reach.png`, 220).then((url) => {
-    handImg.src = url;
-    handImg.style.visibility = 'visible';
-  });
+    createInkCutoutDataURL(`${import.meta.env.BASE_URL}art/ch4-hand-reach.webp`, 220).then((url) => {
+      handImg.src = url;
+      handImg.style.visibility = 'visible';
+    });
+  };
+
+  if (typeof IntersectionObserver !== 'undefined') {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          startCutouts();
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '150% 0px' }
+    );
+    observer.observe(sectionEl);
+  } else {
+    startCutouts();
+  }
 
   const capTempt = createCaptionElement(
-    'SO WHEN THE WOMAN SAW THAT THE TREE WAS GOOD FOR FOOD, AND A DELIGHT TO THE EYES...'
+    'SO WHEN THE WOMAN SAW THAT THE TREE WAS GOOD FOR FOOD, AND A DELIGHT TO THE EYES...',
+    { className: 'ch4-cap-tempt' }
   );
   capTempt.style.top = '22vh';
   capTempt.style.left = 'var(--gutter)';
   capTempt.style.opacity = '0';
 
   const capBite = createCaptionElement(
-    '...SHE TOOK OF ITS FRUIT AND ATE, AND SHE ALSO GAVE SOME TO HER HUSBAND.'
+    '...SHE TOOK OF ITS FRUIT AND ATE, AND SHE ALSO GAVE SOME TO HER HUSBAND.',
+    { className: 'ch4-cap-bite' }
   );
   capBite.style.bottom = '14vh';
   capBite.style.left = 'var(--gutter)';

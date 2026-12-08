@@ -449,18 +449,57 @@ body {
 
 /* Responsive Adjustments */
 @media (max-width: 768px) {
+  .manga-hud {
+    padding: 12px 14px;
+    gap: 8px;
+  }
+
+  .hud-emblem {
+    padding: 5px 9px;
+  }
+
+  .hud-emblem-title {
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+  }
+
+  .hud-chapter-pill {
+    padding: 5px 10px 7px;
+    max-width: 58vw;
+  }
+
+  .hud-chapter-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
   .hud-chapter-dots {
     display: none;
   }
 
   .manga-caption {
-    max-width: 82vw;
-    font-size: 0.76rem;
-    padding: 9px 12px;
+    max-width: min(290px, 84vw);
+    font-size: 0.72rem;
+    line-height: 1.24;
+    padding: 8px 11px;
+    will-change: auto;
+  }
+
+  .manga-pip,
+  .eye-strip-panel {
+    will-change: auto;
   }
 
   .eye-strip-panel {
     width: 88vw !important;
     height: 18vh !important;
+  }
+
+  .hold-reticle-hint {
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
   }
 }

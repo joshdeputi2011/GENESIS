@@ -52,8 +52,10 @@ export function mountChapter6(sectionEl) {
           <!-- Panel I: Serpent (Warm Dust-Ochre Parchment Base) -->
           <div class="ch6-curse-card" style="background-color:#DDD2B8;">
             <img
-              src="${import.meta.env.BASE_URL}art/ch6-curse-serpent.png"
+              src="${import.meta.env.BASE_URL}art/ch6-curse-serpent.webp"
               alt="The Serpent cursed to crawl upon its belly in dust"
+              loading="lazy"
+              decoding="async"
               style="width:100%;height:100%;object-fit:cover;transform:scale(1.12);mix-blend-mode:multiply;filter:contrast(1.08);display:block;"
             />
             <svg viewBox="0 0 300 400" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5;">
@@ -64,8 +66,10 @@ export function mountChapter6(sectionEl) {
           <!-- Panel II: Eve (Muted Sorrow-Crimson Parchment Base) -->
           <div class="ch6-curse-card" style="background-color:#DFB4B4;">
             <img
-              src="${import.meta.env.BASE_URL}art/ch6-curse-eve.png"
+              src="${import.meta.env.BASE_URL}art/ch6-curse-eve.webp"
               alt="Eve in sorrow under descending rain"
+              loading="lazy"
+              decoding="async"
               style="width:100%;height:100%;object-fit:cover;transform:scale(1.12);mix-blend-mode:multiply;filter:contrast(1.08);display:block;"
             />
             <svg viewBox="0 0 300 400" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5;">
@@ -76,8 +80,10 @@ export function mountChapter6(sectionEl) {
           <!-- Panel III: Adam (Bruised Ash-Slate Parchment Base) -->
           <div class="ch6-curse-card" style="background-color:#D2CFC8;">
             <img
-              src="${import.meta.env.BASE_URL}art/ch6-curse-adam.png"
+              src="${import.meta.env.BASE_URL}art/ch6-curse-adam.webp"
               alt="Adam amidst thorns and thistles on cracked earth"
+              loading="lazy"
+              decoding="async"
               style="width:100%;height:100%;object-fit:cover;transform:scale(1.12);mix-blend-mode:multiply;filter:contrast(1.08);display:block;"
             />
             <svg viewBox="0 0 300 400" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5;">
@@ -117,9 +123,11 @@ export function mountChapter6(sectionEl) {
           style="position:relative;width:min(92vw, 1280px);aspect-ratio:16 / 9;max-height:76vh;border:4px solid #070707;outline:1.5px solid rgba(242,239,233,0.45);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,0.85);background-color:#F2EFE9;"
         >
           <img
-            src="${import.meta.env.BASE_URL}art/ch6-exile-figures.png"
+            src="${import.meta.env.BASE_URL}art/ch6-exile-figures.webp"
             alt="Adam and Eve cast out from the Eden gate guarded by the flaming sword"
             class="ch6-exile-img"
+            loading="lazy"
+            decoding="async"
             style="width:100%;height:100%;object-fit:cover;display:block;will-change:transform;"
           />
           <!-- Subtle crimson radial glow over the flaming sword center -->
@@ -175,22 +183,34 @@ export function mountChapter6(sectionEl) {
   const returnBtn = sectionEl.querySelector('.ch6-return-btn');
 
   // Curse Captions (z-index: var(--z-caption) = 30 > triptych)
-  const capSerpent = createCaptionElement('UPON YOUR BELLY YOU SHALL GO.', { variant: 'dark' });
+  const capSerpent = createCaptionElement('UPON YOUR BELLY YOU SHALL GO.', {
+    variant: 'dark',
+    className: 'ch6-cap-serpent'
+  });
   capSerpent.style.bottom = '13vh';
   capSerpent.style.left = '7vw';
   capSerpent.style.opacity = '0';
 
-  const capEve = createCaptionElement('IN PAIN YOU SHALL BRING FORTH CHILDREN.', { variant: 'dark' });
+  const capEve = createCaptionElement('IN PAIN YOU SHALL BRING FORTH CHILDREN.', {
+    variant: 'dark',
+    className: 'ch6-cap-eve'
+  });
   capEve.style.top = '13vh';
   capEve.style.left = '38vw';
   capEve.style.opacity = '0';
 
-  const capAdam = createCaptionElement('CURSED IS THE GROUND BECAUSE OF YOU.', { variant: 'dark' });
+  const capAdam = createCaptionElement('CURSED IS THE GROUND BECAUSE OF YOU.', {
+    variant: 'dark',
+    className: 'ch6-cap-adam'
+  });
   capAdam.style.bottom = '13vh';
   capAdam.style.right = '7vw';
   capAdam.style.opacity = '0';
 
-  const capExile = createCaptionElement('HE DROVE OUT THE MAN.', { variant: 'dark' });
+  const capExile = createCaptionElement('HE DROVE OUT THE MAN.', {
+    variant: 'dark',
+    className: 'ch6-cap-exile'
+  });
   capExile.style.bottom = '13vh';
   capExile.style.left = '7vw';
   capExile.style.opacity = '0';
